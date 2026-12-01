@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.1",
   "type": "pyeongchon_radar_target",
-  "collectedAtKST": "2026-12-01T07:00:40+09:00",
+  "collectedAtKST": "2026-12-02T07:00:36+09:00",
   "name": "관악부영",
   "targetLabel": "84㎡",
   "complexNumber": 1993,
@@ -266,7 +266,7 @@
       "moveInCandidate": false
     },
     {
-      "articleNumber": "2664968701",
+      "articleNumber": "2665289059",
       "dealPrice": 1115000000,
       "exclusiveArea": 84.63,
       "pyeongTypeNumber": 2,
@@ -280,7 +280,7 @@
       "hardSpecialReasons": [],
       "lowFloorOnly": false,
       "normalCandidate": true,
-      "articleDetailUrl": "https://fin.land.naver.com/articles/2664968701",
+      "articleDetailUrl": "https://fin.land.naver.com/articles/2665289059",
       "moveInRaw": "즉시입주 협의 가능",
       "moveInRawAlternatives": [
         "즉시입주 협의 가능"
@@ -696,7 +696,7 @@
       "moveInCandidate": false
     },
     {
-      "articleNumber": "2664968701",
+      "articleNumber": "2665289059",
       "dealPrice": 1115000000,
       "exclusiveArea": 84.63,
       "pyeongTypeNumber": 2,
@@ -710,7 +710,7 @@
       "hardSpecialReasons": [],
       "lowFloorOnly": false,
       "normalCandidate": true,
-      "articleDetailUrl": "https://fin.land.naver.com/articles/2664968701",
+      "articleDetailUrl": "https://fin.land.naver.com/articles/2665289059",
       "moveInRaw": "즉시입주 협의 가능",
       "moveInRawAlternatives": [
         "즉시입주 협의 가능"
