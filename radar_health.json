@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "type": "pyeongchon_radar_health",
-  "collectedAtKST": "2026-12-02T07:00:36+09:00",
-  "runId": "wpiF73BDdTF8UNRGi",
+  "collectedAtKST": "2026-12-03T07:00:31+09:00",
+  "runId": "wgZYA5x1hb1aLlAOU",
   "status": "DEGRADED",
   "flags": [
     "DATA_QUALITY_WARNING"
