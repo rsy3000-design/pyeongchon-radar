@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.1",
   "type": "pyeongchon_radar_target",
-  "collectedAtKST": "2026-12-03T07:00:31+09:00",
+  "collectedAtKST": "2026-12-04T07:00:37+09:00",
   "name": "관악부영",
   "targetLabel": "84㎡",
   "complexNumber": 1993,
@@ -286,7 +286,7 @@
       "moveInCandidate": false
     },
     {
-      "articleNumber": "2665289059",
+      "articleNumber": "2665694285",
       "dealPrice": 1115000000,
       "exclusiveArea": 84.63,
       "pyeongTypeNumber": 2,
@@ -300,7 +300,7 @@
       "hardSpecialReasons": [],
       "lowFloorOnly": false,
       "normalCandidate": false,
-      "articleDetailUrl": "https://fin.land.naver.com/articles/2665289059",
+      "articleDetailUrl": "https://fin.land.naver.com/articles/2665694285",
       "moveInRaw": null,
       "moveInRawAlternatives": [],
       "moveInDate": null,
