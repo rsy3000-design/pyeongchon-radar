@@ -1,0 +1,80 @@
+{
+  "name": "과천제이드자이",
+  "complexNumber": 129776,
+  "targetLabel": "59㎡ 전체 타입",
+  "purpose": "SELL",
+  "collectedAtKST": "2026-12-04T12:21:02+09:00",
+  "runId": "Pz97cizSRtKDhGDVp",
+  "attemptUsed": 1,
+  "collectionSuccess": false,
+  "saleDecisionReady": false,
+  "listingComplete": false,
+  "stage": {
+    "pyeongSuccess": false,
+    "askingSuccess": false,
+    "tradeSuccess": false,
+    "detailSuccess": false,
+    "listComplete": false
+  },
+  "targetPyeongs": [],
+  "typeValidation": [],
+  "listings": [],
+  "askingApiObservations": [],
+  "asking": {
+    "count": null,
+    "minPrice": null,
+    "medianPrice": null,
+    "maxPrice": null
+  },
+  "observedAsking": {
+    "count": 0,
+    "minPrice": null,
+    "maxPrice": null,
+    "medianPrice": null,
+    "priceDistribution": [],
+    "belowOwnAskingCount": 0,
+    "equalOwnAskingCount": 0,
+    "aboveOwnAskingCount": 0,
+    "ownAskingReference": 1890000000,
+    "possibleDuplicateGroups": [],
+    "metadataGroupingUnknownCount": 0,
+    "estimatedGroupedCount": 0,
+    "actualUniqueUnits": null,
+    "groupingLimit": "동일세대 추정만 가능. 저/중/고층 또는 조건 불명은 독립 광고로 보존."
+  },
+  "recentTrades": [],
+  "referenceTrades": [],
+  "pricingReferenceTrades": [],
+  "tradeOutliers": [],
+  "latestTrade": null,
+  "dailyChanges": {
+    "comparable": false,
+    "reason": "CURRENT_INCOMPLETE_OR_YESTERDAY_COMPLETE_SNAPSHOT_MISSING",
+    "previousDate": null,
+    "currentDate": "2026-12-04",
+    "currentCount": null,
+    "previousCount": null,
+    "new": [],
+    "removedOrUnseen": [],
+    "priceUp": [],
+    "priceDown": []
+  },
+  "errors": [
+    {
+      "stage": "jadeCollect",
+      "error": "ValueError: JADE_PYEONG_API_FAILED:HTTP 429"
+    }
+  ],
+  "elapsedSeconds": 5.41,
+  "fatalError": "JADE_COLLECTION_INCOMPLETE; HOLD_SALE_DECISION",
+  "qualityStatus": "ERROR",
+  "qualityFlags": [
+    "JADE_COLLECTION_INCOMPLETE",
+    "JADE_DETAIL_PARTIAL"
+  ],
+  "dataSource": "CURRENT_INCOMPLETE",
+  "comparisonNote": "광고번호 삭제/미조회는 계약 체결의 증거가 아님. 전체 수집 실패 시 당일 매도전략 변경 금지.",
+  "schemaVersion": "2.2",
+  "type": "pyeongchon_radar_target",
+  "publicUrl": "https://api.apify.com/v2/key-value-stores/QTKQiKLSKf7x9DUaj/records/RADAR_129776?signature=1RzYgK2Q0Xs0XZhVEB0rs"
+}
