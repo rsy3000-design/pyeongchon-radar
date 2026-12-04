@@ -8,11 +8,11 @@
   "jadeCollectionSuccess": false,
   "jadeListingComplete": false,
   "jadeSaleDecisionReady": false,
-  "collectionElapsedSeconds": 486.84,
+  "collectionElapsedSeconds": 407.8,
   "jadePolicy": "SELL_ONLY; incomplete current data => HOLD; FALLBACK is reference only",
   "type": "pyeongchon_radar_summary",
-  "collectedAtKST": "2026-12-04T12:21:02+09:00",
-  "runId": "Pz97cizSRtKDhGDVp",
+  "collectedAtKST": "2026-12-04T12:39:04+09:00",
+  "runId": "BZoVIRGKvVeTgcgXA",
   "source": "Naver Pay Real Estate Chrome navigation",
   "targetCount": 9,
   "successfulTargetCount": 8,
@@ -5897,21 +5897,98 @@
       "complexNumber": 129776,
       "targetLabel": "59㎡ 전체 타입",
       "purpose": "SELL",
-      "collectedAtKST": "2026-12-04T12:21:02+09:00",
-      "runId": "Pz97cizSRtKDhGDVp",
+      "collectedAtKST": "2026-12-04T12:39:04+09:00",
+      "runId": "BZoVIRGKvVeTgcgXA",
       "attemptUsed": 1,
+      "pyeongRegistrySource": "USER_VERIFIED_NAVER_PYEONGLIST",
+      "pyeongRegistryVerifiedDate": "2026-12-04",
+      "pyeongRegistryLiveRefreshed": false,
+      "pyeongRegistryHouseholds": 416,
+      "detailCheckedCount": 0,
+      "detailSuccessCount": 0,
+      "rateLimited": true,
+      "rateLimitInfo": {
+        "path": "/front-api/v1/auth/userInfo",
+        "status": 429,
+        "retryAfter": null
+      },
+      "uncollectedPyeongTypes": [
+        3,
+        5,
+        6
+      ],
       "collectionSuccess": false,
       "saleDecisionReady": false,
       "listingComplete": false,
       "stage": {
-        "pyeongSuccess": false,
+        "pyeongSuccess": true,
         "askingSuccess": false,
         "tradeSuccess": false,
-        "detailSuccess": false,
+        "detailSuccess": true,
         "listComplete": false
       },
-      "targetPyeongs": [],
-      "typeValidation": [],
+      "targetPyeongs": [
+        {
+          "number": 3,
+          "name": "81T",
+          "exclusiveArea": 59.99,
+          "supplyArea": 81.7,
+          "householdCount": 2
+        },
+        {
+          "number": 4,
+          "name": "82C",
+          "exclusiveArea": 59.99,
+          "supplyArea": 82.71,
+          "householdCount": 187
+        },
+        {
+          "number": 5,
+          "name": "82A",
+          "exclusiveArea": 59.99,
+          "supplyArea": 82.71,
+          "householdCount": 224
+        },
+        {
+          "number": 6,
+          "name": "83B",
+          "exclusiveArea": 59.99,
+          "supplyArea": 83.76,
+          "householdCount": 3
+        }
+      ],
+      "typeValidation": [
+        {
+          "path": null,
+          "pageCount": 0,
+          "pageNumbers": [],
+          "sourceTotal": null,
+          "sourceRowCount": null,
+          "lastPageReached": false,
+          "issues": [
+            "NO_RECOGNIZED_LIST_RESPONSE",
+            "PUBLIC_PAGE_NOT_VERIFIED"
+          ],
+          "complete": false,
+          "uiDisplayedCount": null,
+          "askingApiCount": null,
+          "observedUniqueArticleCount": 0,
+          "candidateEndpoints": [],
+          "responseSchemaDiagnostics": [],
+          "groupExpansionRequestCount": 0,
+          "groupControlsClicked": 0,
+          "pyeongTypeNumber": 4,
+          "pyeongName": "82C",
+          "publicUrl": "https://fin.land.naver.com/map?center=3zgHLm-2AFtBm&zoom=14&tradeTypes=A1&realEstateTypes=A01&layer=NobwRAlgJmBcYGMD2BbADgGwKYA8D6UWALgIYQZgA0YaJATiSgM5zjLrY4CSMsAjACYAnAHYRANgC%2B1JlnoIAFgAV6jFrHCkARnDD0iEBNip66Bo1gAqDQpYCeaLOrABBPif2HsSu1iQA7AHN7RwA5AFcULSw6ZwAWMGkwOmJwun8SLWNYIjpwrEkAXSA",
+          "askingApi": {
+            "status": null,
+            "error": null,
+            "skipped": true,
+            "reason": "PRIMARY_LIST_NOT_COMPLETE_OR_RATE_LIMIT"
+          },
+          "askingApiDisagreesWithPage": false
+        }
+      ],
       "listings": [],
       "askingApiObservations": [],
       "asking": {
@@ -5955,16 +6032,35 @@
       },
       "errors": [
         {
-          "stage": "jadeCollect",
-          "error": "ValueError: JADE_PYEONG_API_FAILED:HTTP 429"
+          "stage": "jadeRealPrice",
+          "pyeongTypeNumber": 4,
+          "page": 0,
+          "error": "JADE_RATE_LIMIT_STOP"
+        },
+        {
+          "stage": "jadeRealPrice",
+          "pyeongTypeNumber": 4,
+          "error": "TRADE_LAST_PAGE_NOT_PROVEN"
+        },
+        {
+          "stage": "jadeList",
+          "pyeongTypeNumber": 4,
+          "error": "NO_RECOGNIZED_LIST_RESPONSE,PUBLIC_PAGE_NOT_VERIFIED"
+        },
+        {
+          "stage": "jadeRateLimit",
+          "error": "HTTP 429; further Jade requests stopped",
+          "path": "/front-api/v1/auth/userInfo",
+          "status": 429,
+          "retryAfter": null
         }
       ],
-      "elapsedSeconds": 5.41,
+      "elapsedSeconds": 15.4,
       "fatalError": "JADE_COLLECTION_INCOMPLETE; HOLD_SALE_DECISION",
       "qualityStatus": "ERROR",
       "qualityFlags": [
         "JADE_COLLECTION_INCOMPLETE",
-        "JADE_DETAIL_PARTIAL"
+        "JADE_RATE_LIMIT_STOP"
       ],
       "dataSource": "CURRENT_INCOMPLETE",
       "comparisonNote": "광고번호 삭제/미조회는 계약 체결의 증거가 아님. 전체 수집 실패 시 당일 매도전략 변경 금지.",
@@ -11871,21 +11967,98 @@
       "complexNumber": 129776,
       "targetLabel": "59㎡ 전체 타입",
       "purpose": "SELL",
-      "collectedAtKST": "2026-12-04T12:21:02+09:00",
-      "runId": "Pz97cizSRtKDhGDVp",
+      "collectedAtKST": "2026-12-04T12:39:04+09:00",
+      "runId": "BZoVIRGKvVeTgcgXA",
       "attemptUsed": 1,
+      "pyeongRegistrySource": "USER_VERIFIED_NAVER_PYEONGLIST",
+      "pyeongRegistryVerifiedDate": "2026-12-04",
+      "pyeongRegistryLiveRefreshed": false,
+      "pyeongRegistryHouseholds": 416,
+      "detailCheckedCount": 0,
+      "detailSuccessCount": 0,
+      "rateLimited": true,
+      "rateLimitInfo": {
+        "path": "/front-api/v1/auth/userInfo",
+        "status": 429,
+        "retryAfter": null
+      },
+      "uncollectedPyeongTypes": [
+        3,
+        5,
+        6
+      ],
       "collectionSuccess": false,
       "saleDecisionReady": false,
       "listingComplete": false,
       "stage": {
-        "pyeongSuccess": false,
+        "pyeongSuccess": true,
         "askingSuccess": false,
         "tradeSuccess": false,
-        "detailSuccess": false,
+        "detailSuccess": true,
         "listComplete": false
       },
-      "targetPyeongs": [],
-      "typeValidation": [],
+      "targetPyeongs": [
+        {
+          "number": 3,
+          "name": "81T",
+          "exclusiveArea": 59.99,
+          "supplyArea": 81.7,
+          "householdCount": 2
+        },
+        {
+          "number": 4,
+          "name": "82C",
+          "exclusiveArea": 59.99,
+          "supplyArea": 82.71,
+          "householdCount": 187
+        },
+        {
+          "number": 5,
+          "name": "82A",
+          "exclusiveArea": 59.99,
+          "supplyArea": 82.71,
+          "householdCount": 224
+        },
+        {
+          "number": 6,
+          "name": "83B",
+          "exclusiveArea": 59.99,
+          "supplyArea": 83.76,
+          "householdCount": 3
+        }
+      ],
+      "typeValidation": [
+        {
+          "path": null,
+          "pageCount": 0,
+          "pageNumbers": [],
+          "sourceTotal": null,
+          "sourceRowCount": null,
+          "lastPageReached": false,
+          "issues": [
+            "NO_RECOGNIZED_LIST_RESPONSE",
+            "PUBLIC_PAGE_NOT_VERIFIED"
+          ],
+          "complete": false,
+          "uiDisplayedCount": null,
+          "askingApiCount": null,
+          "observedUniqueArticleCount": 0,
+          "candidateEndpoints": [],
+          "responseSchemaDiagnostics": [],
+          "groupExpansionRequestCount": 0,
+          "groupControlsClicked": 0,
+          "pyeongTypeNumber": 4,
+          "pyeongName": "82C",
+          "publicUrl": "https://fin.land.naver.com/map?center=3zgHLm-2AFtBm&zoom=14&tradeTypes=A1&realEstateTypes=A01&layer=NobwRAlgJmBcYGMD2BbADgGwKYA8D6UWALgIYQZgA0YaJATiSgM5zjLrY4CSMsAjACYAnAHYRANgC%2B1JlnoIAFgAV6jFrHCkARnDD0iEBNip66Bo1gAqDQpYCeaLOrABBPif2HsSu1iQA7AHN7RwA5AFcULSw6ZwAWMGkwOmJwun8SLWNYIjpwrEkAXSA",
+          "askingApi": {
+            "status": null,
+            "error": null,
+            "skipped": true,
+            "reason": "PRIMARY_LIST_NOT_COMPLETE_OR_RATE_LIMIT"
+          },
+          "askingApiDisagreesWithPage": false
+        }
+      ],
       "listings": [],
       "askingApiObservations": [],
       "asking": {
@@ -11929,16 +12102,35 @@
       },
       "errors": [
         {
-          "stage": "jadeCollect",
-          "error": "ValueError: JADE_PYEONG_API_FAILED:HTTP 429"
+          "stage": "jadeRealPrice",
+          "pyeongTypeNumber": 4,
+          "page": 0,
+          "error": "JADE_RATE_LIMIT_STOP"
+        },
+        {
+          "stage": "jadeRealPrice",
+          "pyeongTypeNumber": 4,
+          "error": "TRADE_LAST_PAGE_NOT_PROVEN"
+        },
+        {
+          "stage": "jadeList",
+          "pyeongTypeNumber": 4,
+          "error": "NO_RECOGNIZED_LIST_RESPONSE,PUBLIC_PAGE_NOT_VERIFIED"
+        },
+        {
+          "stage": "jadeRateLimit",
+          "error": "HTTP 429; further Jade requests stopped",
+          "path": "/front-api/v1/auth/userInfo",
+          "status": 429,
+          "retryAfter": null
         }
       ],
-      "elapsedSeconds": 5.41,
+      "elapsedSeconds": 15.4,
       "fatalError": "JADE_COLLECTION_INCOMPLETE; HOLD_SALE_DECISION",
       "qualityStatus": "ERROR",
       "qualityFlags": [
         "JADE_COLLECTION_INCOMPLETE",
-        "JADE_DETAIL_PARTIAL"
+        "JADE_RATE_LIMIT_STOP"
       ],
       "dataSource": "CURRENT_FAILED_NO_FALLBACK",
       "comparisonNote": "광고번호 삭제/미조회는 계약 체결의 증거가 아님. 전체 수집 실패 시 당일 매도전략 변경 금지.",
