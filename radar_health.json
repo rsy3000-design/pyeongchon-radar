@@ -1,33 +1,64 @@
 {
   "schemaVersion": "1.0",
   "type": "pyeongchon_radar_health",
-  "collectedAtKST": "2026-12-04T15:11:34+09:00",
-  "runId": "RGfEXBeYgIpLz3MJY",
+  "collectedAtKST": "2026-12-04T16:03:28+09:00",
+  "runId": "rL9NfBi2B6a9LCj4j",
   "status": "DEGRADED",
   "flags": [
-    "PARTIAL_COLLECTION",
-    "DATA_QUALITY_ERROR"
+    "DATA_QUALITY_WARNING"
   ],
   "selfTestPassed": true,
+  "selfTestScope": "summary_schema_and_saved_record_only",
+  "collectionVerified": true,
+  "jadeTypeCoverage": {
+    "59A": {
+      "typeLabel": "59A",
+      "pyeongTypeNumber": 5,
+      "complete": true,
+      "advertisementCount": 24,
+      "expectedGroupCount": 14,
+      "collectedGroupCount": 14,
+      "pagesRead": 1,
+      "errors": [],
+      "status": "OK"
+    },
+    "59C": {
+      "typeLabel": "59C",
+      "pyeongTypeNumber": 4,
+      "complete": true,
+      "advertisementCount": 18,
+      "expectedGroupCount": 9,
+      "collectedGroupCount": 9,
+      "pagesRead": 1,
+      "errors": [],
+      "status": "OK"
+    }
+  },
+  "collectorVersion": "6.10",
   "selfTestIssues": [],
-  "successfulTargetCount": 0,
+  "successfulTargetCount": 9,
   "targetCount": 9,
-  "allTargetsSuccessful": false,
-  "summaryQualityStatus": "ERROR",
+  "allTargetsSuccessful": true,
+  "summaryQualityStatus": "WARNING",
   "summaryQualityFlags": [
-    "PARTIAL_COLLECTION",
-    "TARGET_QUALITY_ERROR"
+    "TARGET_QUALITY_WARNING"
   ],
   "githubTokenConfigured": true,
   "githubMirrorAllSuccessful": true,
-  "githubMirrorSuccessCount": 10,
-  "githubMirrorTotalCount": 10,
+  "githubMirrorSuccessCount": 11,
+  "githubMirrorTotalCount": 11,
   "githubResults": [
     {
       "success": true,
       "path": "radar_summary.json",
       "attempts": 1,
       "rawUrl": "https://raw.githubusercontent.com/rsy3000-design/pyeongchon-radar/main/radar_summary.json"
+    },
+    {
+      "success": true,
+      "path": "radar_summary_last_good.json",
+      "attempts": 1,
+      "rawUrl": "https://raw.githubusercontent.com/rsy3000-design/pyeongchon-radar/main/radar_summary_last_good.json"
     },
     {
       "success": true,
