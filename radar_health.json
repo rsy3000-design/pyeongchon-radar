@@ -1,37 +1,33 @@
 {
   "schemaVersion": "1.0",
   "type": "pyeongchon_radar_health",
-  "collectedAtKST": "2026-12-04T13:17:36+09:00",
-  "runId": "fE4rSAyFt9XspG92G",
+  "collectedAtKST": "2026-12-04T15:11:34+09:00",
+  "runId": "RGfEXBeYgIpLz3MJY",
   "status": "DEGRADED",
   "flags": [
-    "DATA_QUALITY_WARNING"
+    "PARTIAL_COLLECTION",
+    "DATA_QUALITY_ERROR"
   ],
   "selfTestPassed": true,
   "selfTestIssues": [],
-  "successfulTargetCount": 9,
+  "successfulTargetCount": 0,
   "targetCount": 9,
-  "allTargetsSuccessful": true,
-  "summaryQualityStatus": "WARNING",
+  "allTargetsSuccessful": false,
+  "summaryQualityStatus": "ERROR",
   "summaryQualityFlags": [
-    "TARGET_QUALITY_WARNING"
+    "PARTIAL_COLLECTION",
+    "TARGET_QUALITY_ERROR"
   ],
   "githubTokenConfigured": true,
   "githubMirrorAllSuccessful": true,
-  "githubMirrorSuccessCount": 11,
-  "githubMirrorTotalCount": 11,
+  "githubMirrorSuccessCount": 10,
+  "githubMirrorTotalCount": 10,
   "githubResults": [
     {
       "success": true,
       "path": "radar_summary.json",
       "attempts": 1,
       "rawUrl": "https://raw.githubusercontent.com/rsy3000-design/pyeongchon-radar/main/radar_summary.json"
-    },
-    {
-      "success": true,
-      "path": "radar_summary_last_good.json",
-      "attempts": 1,
-      "rawUrl": "https://raw.githubusercontent.com/rsy3000-design/pyeongchon-radar/main/radar_summary_last_good.json"
     },
     {
       "success": true,
