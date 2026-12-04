@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.1",
   "type": "pyeongchon_radar_target",
-  "collectedAtKST": "2026-12-04T16:03:28+09:00",
+  "collectedAtKST": "2026-12-05T07:00:44+09:00",
   "name": "과천제이드자이",
   "targetLabel": "59A·59C",
   "complexNumber": 129776,
@@ -2326,11 +2326,11 @@
         "detailCode": "success",
         "message": "",
         "result": {
-          "seed": "c20b7a1b-f7c3-4899-9fd6-0b01a2b7472f",
+          "seed": "ab111bee-ce70-4a0b-b2c1-8e58a2c653ac",
           "lastInfo": [
             0,
-            -439.6578944609528,
-            "2661475165"
+            -439.97585518298143,
+            "2661475295"
           ],
           "hasNextPage": false,
           "totalCount": 14,
@@ -6007,88 +6007,6 @@
               "representativeArticleInfo": {
                 "complexName": "과천제이드자이",
                 "complexNumber": 129776,
-                "articleNumber": "2661475295",
-                "articleName": "과천제이드자이",
-                "dongName": "901",
-                "tradeType": "A1",
-                "realEstateType": "A01",
-                "spaceInfo": {
-                  "supplySpace": 82.71,
-                  "contractSpace": 122.77,
-                  "exclusiveSpace": 59.99,
-                  "landSpace": 27500,
-                  "floorSpace": 0,
-                  "supplySpaceName": "82A",
-                  "exclusiveSpaceName": "59.99A",
-                  "nameType": "A"
-                },
-                "landInfo": {},
-                "buildingInfo": {
-                  "buildingConjunctionDateType": "CDY01",
-                  "buildingConjunctionDate": "20211224",
-                  "approvalElapsedYear": 5
-                },
-                "verificationInfo": {
-                  "verificationType": "NONE",
-                  "isAssociationArticle": true,
-                  "exposureStartDate": "2026-11-12",
-                  "articleConfirmDate": "2026-11-12"
-                },
-                "brokerInfo": {
-                  "cpId": "KAR",
-                  "brokerageName": "과천그랑레브데시앙공인중개사사무소",
-                  "brokerName": "한국공인중개사협회",
-                  "cpOutLinkType": "NONE"
-                },
-                "articleDetail": {
-                  "direction": "SS",
-                  "directionStandard": "거실 기준",
-                  "articleFeatureDescription": "59A 4베이 로얄동로얄층 율목초중도보 공세권",
-                  "directTrade": false,
-                  "floorInfo": "중/25",
-                  "floorDetailInfo": {
-                    "targetFloor": "중",
-                    "totalFloor": "25",
-                    "groundTotalFloor": "-",
-                    "undergroundTotalFloor": "-",
-                    "floorType": "20",
-                    "residenceType": "1"
-                  },
-                  "isSafeLessorOfHug": false
-                },
-                "articleMediaDto": {
-                  "imageCount": 0,
-                  "isVrExposed": false,
-                  "photos": []
-                },
-                "articleMedia": {
-                  "imageCount": 0,
-                  "isVrExposed": false,
-                  "photos": []
-                },
-                "address": {
-                  "city": "경기도",
-                  "division": "과천시",
-                  "sector": "갈현동",
-                  "legalDivisionNumber": "4129010300",
-                  "coordinates": {
-                    "xCoordinate": 126.981745,
-                    "yCoordinate": 37.406675
-                  }
-                },
-                "priceInfo": {
-                  "dealPrice": 1900000000,
-                  "warrantyPrice": 0,
-                  "rentPrice": 0,
-                  "managementFeeAmount": 240000,
-                  "priceChangeStatus": 0
-                }
-              }
-            },
-            {
-              "representativeArticleInfo": {
-                "complexName": "과천제이드자이",
-                "complexNumber": 129776,
                 "articleNumber": "2661475165",
                 "articleName": "과천제이드자이",
                 "dongName": "907",
@@ -6166,6 +6084,88 @@
                   "priceChangeStatus": 0
                 }
               }
+            },
+            {
+              "representativeArticleInfo": {
+                "complexName": "과천제이드자이",
+                "complexNumber": 129776,
+                "articleNumber": "2661475295",
+                "articleName": "과천제이드자이",
+                "dongName": "901",
+                "tradeType": "A1",
+                "realEstateType": "A01",
+                "spaceInfo": {
+                  "supplySpace": 82.71,
+                  "contractSpace": 122.77,
+                  "exclusiveSpace": 59.99,
+                  "landSpace": 27500,
+                  "floorSpace": 0,
+                  "supplySpaceName": "82A",
+                  "exclusiveSpaceName": "59.99A",
+                  "nameType": "A"
+                },
+                "landInfo": {},
+                "buildingInfo": {
+                  "buildingConjunctionDateType": "CDY01",
+                  "buildingConjunctionDate": "20211224",
+                  "approvalElapsedYear": 5
+                },
+                "verificationInfo": {
+                  "verificationType": "NONE",
+                  "isAssociationArticle": true,
+                  "exposureStartDate": "2026-11-12",
+                  "articleConfirmDate": "2026-11-12"
+                },
+                "brokerInfo": {
+                  "cpId": "KAR",
+                  "brokerageName": "과천그랑레브데시앙공인중개사사무소",
+                  "brokerName": "한국공인중개사협회",
+                  "cpOutLinkType": "NONE"
+                },
+                "articleDetail": {
+                  "direction": "SS",
+                  "directionStandard": "거실 기준",
+                  "articleFeatureDescription": "59A 4베이 로얄동로얄층 율목초중도보 공세권",
+                  "directTrade": false,
+                  "floorInfo": "중/25",
+                  "floorDetailInfo": {
+                    "targetFloor": "중",
+                    "totalFloor": "25",
+                    "groundTotalFloor": "-",
+                    "undergroundTotalFloor": "-",
+                    "floorType": "20",
+                    "residenceType": "1"
+                  },
+                  "isSafeLessorOfHug": false
+                },
+                "articleMediaDto": {
+                  "imageCount": 0,
+                  "isVrExposed": false,
+                  "photos": []
+                },
+                "articleMedia": {
+                  "imageCount": 0,
+                  "isVrExposed": false,
+                  "photos": []
+                },
+                "address": {
+                  "city": "경기도",
+                  "division": "과천시",
+                  "sector": "갈현동",
+                  "legalDivisionNumber": "4129010300",
+                  "coordinates": {
+                    "xCoordinate": 126.981745,
+                    "yCoordinate": 37.406675
+                  }
+                },
+                "priceInfo": {
+                  "dealPrice": 1900000000,
+                  "warrantyPrice": 0,
+                  "rentPrice": 0,
+                  "managementFeeAmount": 240000,
+                  "priceChangeStatus": 0
+                }
+              }
             }
           ]
         }
@@ -6195,10 +6195,10 @@
         "detailCode": "success",
         "message": "",
         "result": {
-          "seed": "5b6ada86-6fb7-48e5-8788-3ee18c9400aa",
+          "seed": "f3d40371-851f-49bc-973d-d0051c34838b",
           "lastInfo": [
             0,
-            -19.86730736566621,
+            -19.776158187182308,
             "2665790548"
           ],
           "hasNextPage": false,
@@ -8023,88 +8023,6 @@
               "representativeArticleInfo": {
                 "complexName": "과천제이드자이",
                 "complexNumber": 129776,
-                "articleNumber": "2664018776",
-                "articleName": "과천제이드자이",
-                "dongName": "907",
-                "tradeType": "A1",
-                "realEstateType": "A01",
-                "spaceInfo": {
-                  "supplySpace": 82.71,
-                  "contractSpace": 122.77,
-                  "exclusiveSpace": 59.99,
-                  "landSpace": 27500,
-                  "floorSpace": 0,
-                  "supplySpaceName": "82C",
-                  "exclusiveSpaceName": "59.99C",
-                  "nameType": "C"
-                },
-                "landInfo": {},
-                "buildingInfo": {
-                  "buildingConjunctionDateType": "CDY01",
-                  "buildingConjunctionDate": "20211224",
-                  "approvalElapsedYear": 5
-                },
-                "verificationInfo": {
-                  "verificationType": "NDOC1",
-                  "isAssociationArticle": false,
-                  "exposureStartDate": "2026-11-25",
-                  "articleConfirmDate": "2026-11-25"
-                },
-                "brokerInfo": {
-                  "cpId": "bizmk",
-                  "brokerageName": "과천그랑레브데시앙공인중개사사무소",
-                  "brokerName": "매경부동산",
-                  "cpOutLinkType": "CP_NAME"
-                },
-                "articleDetail": {
-                  "direction": "SS",
-                  "directionStandard": "거실 기준",
-                  "articleFeatureDescription": "59C 4베이판상형구조 풀옵션 율목초중도보 공세권",
-                  "directTrade": false,
-                  "floorInfo": "중/20",
-                  "floorDetailInfo": {
-                    "targetFloor": "중",
-                    "totalFloor": "20",
-                    "groundTotalFloor": "-",
-                    "undergroundTotalFloor": "-",
-                    "floorType": "20",
-                    "residenceType": "1"
-                  },
-                  "isSafeLessorOfHug": false
-                },
-                "articleMediaDto": {
-                  "imageCount": 0,
-                  "isVrExposed": false,
-                  "photos": []
-                },
-                "articleMedia": {
-                  "imageCount": 0,
-                  "isVrExposed": false,
-                  "photos": []
-                },
-                "address": {
-                  "city": "경기도",
-                  "division": "과천시",
-                  "sector": "갈현동",
-                  "legalDivisionNumber": "4129010300",
-                  "coordinates": {
-                    "xCoordinate": 126.982534,
-                    "yCoordinate": 37.406611
-                  }
-                },
-                "priceInfo": {
-                  "dealPrice": 1860000000,
-                  "warrantyPrice": 0,
-                  "rentPrice": 0,
-                  "managementFeeAmount": 290000,
-                  "priceChangeStatus": 0
-                }
-              }
-            },
-            {
-              "representativeArticleInfo": {
-                "complexName": "과천제이드자이",
-                "complexNumber": 129776,
                 "articleNumber": "2664018488",
                 "articleName": "과천제이드자이",
                 "dongName": "901",
@@ -8658,6 +8576,88 @@
                     "haveFavorite": false
                   }
                 ]
+              }
+            },
+            {
+              "representativeArticleInfo": {
+                "complexName": "과천제이드자이",
+                "complexNumber": 129776,
+                "articleNumber": "2664018776",
+                "articleName": "과천제이드자이",
+                "dongName": "907",
+                "tradeType": "A1",
+                "realEstateType": "A01",
+                "spaceInfo": {
+                  "supplySpace": 82.71,
+                  "contractSpace": 122.77,
+                  "exclusiveSpace": 59.99,
+                  "landSpace": 27500,
+                  "floorSpace": 0,
+                  "supplySpaceName": "82C",
+                  "exclusiveSpaceName": "59.99C",
+                  "nameType": "C"
+                },
+                "landInfo": {},
+                "buildingInfo": {
+                  "buildingConjunctionDateType": "CDY01",
+                  "buildingConjunctionDate": "20211224",
+                  "approvalElapsedYear": 5
+                },
+                "verificationInfo": {
+                  "verificationType": "NDOC1",
+                  "isAssociationArticle": false,
+                  "exposureStartDate": "2026-11-25",
+                  "articleConfirmDate": "2026-11-25"
+                },
+                "brokerInfo": {
+                  "cpId": "bizmk",
+                  "brokerageName": "과천그랑레브데시앙공인중개사사무소",
+                  "brokerName": "매경부동산",
+                  "cpOutLinkType": "CP_NAME"
+                },
+                "articleDetail": {
+                  "direction": "SS",
+                  "directionStandard": "거실 기준",
+                  "articleFeatureDescription": "59C 4베이판상형구조 풀옵션 율목초중도보 공세권",
+                  "directTrade": false,
+                  "floorInfo": "중/20",
+                  "floorDetailInfo": {
+                    "targetFloor": "중",
+                    "totalFloor": "20",
+                    "groundTotalFloor": "-",
+                    "undergroundTotalFloor": "-",
+                    "floorType": "20",
+                    "residenceType": "1"
+                  },
+                  "isSafeLessorOfHug": false
+                },
+                "articleMediaDto": {
+                  "imageCount": 0,
+                  "isVrExposed": false,
+                  "photos": []
+                },
+                "articleMedia": {
+                  "imageCount": 0,
+                  "isVrExposed": false,
+                  "photos": []
+                },
+                "address": {
+                  "city": "경기도",
+                  "division": "과천시",
+                  "sector": "갈현동",
+                  "legalDivisionNumber": "4129010300",
+                  "coordinates": {
+                    "xCoordinate": 126.982534,
+                    "yCoordinate": 37.406611
+                  }
+                },
+                "priceInfo": {
+                  "dealPrice": 1860000000,
+                  "warrantyPrice": 0,
+                  "rentPrice": 0,
+                  "managementFeeAmount": 290000,
+                  "priceChangeStatus": 0
+                }
               }
             },
             {
