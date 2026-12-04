@@ -1,25 +1,40 @@
 {
-  "schemaVersion": "1.0",
+  "schemaVersion": "1.1",
+  "testMode": false,
+  "githubMirrorSkippedForTest": false,
+  "pyeongchonTargetCount": 8,
+  "pyeongchonSuccessfulTargetCount": 8,
+  "pyeongchonAllTargetsSuccessful": true,
+  "jadeTargetCount": 1,
+  "jadeCollectionSuccess": false,
+  "jadeListingComplete": false,
+  "jadeSaleDecisionReady": false,
+  "collectionElapsedSeconds": 486.84,
+  "jadeElapsedSeconds": 5.41,
+  "elapsedSecondsBeforeHealth": 506.3,
   "type": "pyeongchon_radar_health",
-  "collectedAtKST": "2026-12-04T07:00:37+09:00",
-  "runId": "Hxy0w1trbxc8lh8An",
+  "collectedAtKST": "2026-12-04T12:21:02+09:00",
+  "runId": "Pz97cizSRtKDhGDVp",
   "status": "DEGRADED",
   "flags": [
-    "DATA_QUALITY_WARNING"
+    "PARTIAL_COLLECTION",
+    "DATA_QUALITY_ERROR"
   ],
   "selfTestPassed": true,
   "selfTestIssues": [],
   "successfulTargetCount": 8,
-  "targetCount": 8,
-  "allTargetsSuccessful": true,
-  "summaryQualityStatus": "WARNING",
+  "targetCount": 9,
+  "allTargetsSuccessful": false,
+  "summaryQualityStatus": "ERROR",
   "summaryQualityFlags": [
-    "TARGET_QUALITY_WARNING"
+    "PARTIAL_COLLECTION",
+    "TARGET_QUALITY_WARNING",
+    "TARGET_QUALITY_ERROR"
   ],
   "githubTokenConfigured": true,
   "githubMirrorAllSuccessful": true,
-  "githubMirrorSuccessCount": 10,
-  "githubMirrorTotalCount": 10,
+  "githubMirrorSuccessCount": 11,
+  "githubMirrorTotalCount": 11,
   "githubResults": [
     {
       "success": true,
@@ -29,9 +44,9 @@
     },
     {
       "success": true,
-      "path": "radar_summary_last_good.json",
+      "path": "radar_pyeongchon_last_good.json",
       "attempts": 1,
-      "rawUrl": "https://raw.githubusercontent.com/rsy3000-design/pyeongchon-radar/main/radar_summary_last_good.json"
+      "rawUrl": "https://raw.githubusercontent.com/rsy3000-design/pyeongchon-radar/main/radar_pyeongchon_last_good.json"
     },
     {
       "success": true,
@@ -80,6 +95,12 @@
       "path": "targets/2811.json",
       "attempts": 1,
       "rawUrl": "https://raw.githubusercontent.com/rsy3000-design/pyeongchon-radar/main/targets/2811.json"
+    },
+    {
+      "success": true,
+      "path": "targets/129776.json",
+      "attempts": 1,
+      "rawUrl": "https://raw.githubusercontent.com/rsy3000-design/pyeongchon-radar/main/targets/129776.json"
     }
   ],
   "apifySummaryUrl": "https://api.apify.com/v2/key-value-stores/QTKQiKLSKf7x9DUaj/records/RADAR_SUMMARY?signature=1RxJ3hKPJevhylL9UM33s",
