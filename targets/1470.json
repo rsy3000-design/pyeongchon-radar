@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.1",
   "type": "pyeongchon_radar_target",
-  "collectedAtKST": "2026-12-05T07:00:44+09:00",
+  "collectedAtKST": "2026-12-06T07:00:35+09:00",
   "name": "무궁화건영",
   "targetLabel": "84㎡",
   "complexNumber": 1470,
@@ -42,7 +42,7 @@
   },
   "listings": [
     {
-      "articleNumber": "2665939227",
+      "articleNumber": "2666115714",
       "dealPrice": 1000000000,
       "exclusiveArea": 84.84,
       "pyeongTypeNumber": 3,
@@ -56,7 +56,7 @@
       "hardSpecialReasons": [],
       "lowFloorOnly": false,
       "normalCandidate": true,
-      "articleDetailUrl": "https://fin.land.naver.com/articles/2665939227",
+      "articleDetailUrl": "https://fin.land.naver.com/articles/2666115714",
       "moveInRaw": "즉시입주 협의 가능",
       "moveInRawAlternatives": [
         "즉시입주 협의 가능"
@@ -238,7 +238,7 @@
   ],
   "normalCandidates": [
     {
-      "articleNumber": "2665939227",
+      "articleNumber": "2666115714",
       "dealPrice": 1000000000,
       "exclusiveArea": 84.84,
       "pyeongTypeNumber": 3,
@@ -252,7 +252,7 @@
       "hardSpecialReasons": [],
       "lowFloorOnly": false,
       "normalCandidate": true,
-      "articleDetailUrl": "https://fin.land.naver.com/articles/2665939227",
+      "articleDetailUrl": "https://fin.land.naver.com/articles/2666115714",
       "moveInRaw": "즉시입주 협의 가능",
       "moveInRawAlternatives": [
         "즉시입주 협의 가능"
