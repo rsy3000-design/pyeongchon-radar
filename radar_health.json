@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "type": "pyeongchon_radar_health",
-  "collectedAtKST": "2026-12-05T07:00:44+09:00",
-  "runId": "IzMT0mQo32AVarrZX",
+  "collectedAtKST": "2026-12-06T07:00:35+09:00",
+  "runId": "eFzL5MbVbW5halvbq",
   "status": "DEGRADED",
   "flags": [
     "DATA_QUALITY_WARNING"
@@ -26,7 +26,7 @@
       "typeLabel": "59C",
       "pyeongTypeNumber": 4,
       "complete": true,
-      "advertisementCount": 18,
+      "advertisementCount": 17,
       "expectedGroupCount": 9,
       "collectedGroupCount": 9,
       "pagesRead": 1,
