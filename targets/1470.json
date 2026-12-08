@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.1",
   "type": "pyeongchon_radar_target",
-  "collectedAtKST": "2026-12-08T07:00:30+09:00",
+  "collectedAtKST": "2026-12-09T07:00:36+09:00",
   "name": "무궁화건영",
   "targetLabel": "84㎡",
   "complexNumber": 1470,
@@ -19,30 +19,30 @@
     "MOVE_IN_CHEAPER_UNRESOLVED"
   ],
   "asking": {
-    "count": 6,
+    "count": 7,
     "minPrice": 1000000000,
-    "maxPrice": 1100000000,
-    "medianPrice": 1052500000,
+    "maxPrice": 1130000000,
+    "medianPrice": 1065000000,
     "knownNormalMinPrice": 1000000000,
-    "knownNormalMaxPrice": 1100000000,
+    "knownNormalMaxPrice": 1130000000,
     "radarNormalCandidateMinPrice": 1000000000,
-    "radarNormalCandidateMaxPrice": 1100000000,
-    "radarNormalCandidateCount": 5,
+    "radarNormalCandidateMaxPrice": 1130000000,
+    "radarNormalCandidateCount": 6,
     "moveInDeadline": "2027-02-28",
     "moveInCandidateMinPrice": 1020000000,
     "moveInCandidateCount": 1,
     "moveInCheaperUnresolvedCount": 1,
-    "moveInPendingCount": 3,
+    "moveInPendingCount": 4,
     "moveInExcludedCount": 2,
     "moveInUncheckedCount": 0,
-    "detailCheckedCount": 6,
-    "detailSuccessCount": 6,
-    "detailTargetMax": 6,
+    "detailCheckedCount": 7,
+    "detailSuccessCount": 7,
+    "detailTargetMax": 7,
     "detailScope": "dynamic_min_6_normal_3_max_12"
   },
   "listings": [
     {
-      "articleNumber": "2666115714",
+      "articleNumber": "2666805647",
       "dealPrice": 1000000000,
       "exclusiveArea": 84.84,
       "pyeongTypeNumber": 3,
@@ -56,7 +56,7 @@
       "hardSpecialReasons": [],
       "lowFloorOnly": false,
       "normalCandidate": true,
-      "articleDetailUrl": "https://fin.land.naver.com/articles/2666115714",
+      "articleDetailUrl": "https://fin.land.naver.com/articles/2666805647",
       "moveInRaw": "즉시입주 협의 가능",
       "moveInRawAlternatives": [
         "즉시입주 협의 가능"
@@ -73,7 +73,7 @@
       "moveInCandidate": false
     },
     {
-      "articleNumber": "2665299592",
+      "articleNumber": "2666806180",
       "dealPrice": 1020000000,
       "exclusiveArea": 84.84,
       "pyeongTypeNumber": 3,
@@ -87,7 +87,7 @@
       "hardSpecialReasons": [],
       "lowFloorOnly": false,
       "normalCandidate": true,
-      "articleDetailUrl": "https://fin.land.naver.com/articles/2665299592",
+      "articleDetailUrl": "https://fin.land.naver.com/articles/2666806180",
       "moveInRaw": "2027년 02월 05일",
       "moveInRawAlternatives": [
         "2027년 02월 05일"
@@ -234,11 +234,42 @@
       "moveInStatus": "PENDING",
       "moveInReason": "협의/임차인/임대조건 또는 상충 정보: 명도 확인 필요",
       "moveInCandidate": false
+    },
+    {
+      "articleNumber": "2666832034",
+      "dealPrice": 1130000000,
+      "exclusiveArea": 84.84,
+      "pyeongTypeNumber": 3,
+      "dongName": "701",
+      "floorText": "중/15층",
+      "description": null,
+      "detailFound": true,
+      "detailSkipped": null,
+      "detailError": null,
+      "specialReasons": [],
+      "hardSpecialReasons": [],
+      "lowFloorOnly": false,
+      "normalCandidate": true,
+      "articleDetailUrl": "https://fin.land.naver.com/articles/2666832034",
+      "moveInRaw": "즉시입주 협의 가능",
+      "moveInRawAlternatives": [
+        "즉시입주 협의 가능"
+      ],
+      "moveInDate": null,
+      "moveInDatePrecision": null,
+      "moveInImmediate": true,
+      "leaseExpiryRaw": [],
+      "leaseExpiryDate": null,
+      "existingDepositRaw": null,
+      "moveInDeadline": "2027-02-28",
+      "moveInStatus": "PENDING",
+      "moveInReason": "협의/임차인/임대조건 또는 상충 정보: 명도 확인 필요",
+      "moveInCandidate": false
     }
   ],
   "normalCandidates": [
     {
-      "articleNumber": "2666115714",
+      "articleNumber": "2666805647",
       "dealPrice": 1000000000,
       "exclusiveArea": 84.84,
       "pyeongTypeNumber": 3,
@@ -252,7 +283,7 @@
       "hardSpecialReasons": [],
       "lowFloorOnly": false,
       "normalCandidate": true,
-      "articleDetailUrl": "https://fin.land.naver.com/articles/2666115714",
+      "articleDetailUrl": "https://fin.land.naver.com/articles/2666805647",
       "moveInRaw": "즉시입주 협의 가능",
       "moveInRawAlternatives": [
         "즉시입주 협의 가능"
@@ -269,7 +300,7 @@
       "moveInCandidate": false
     },
     {
-      "articleNumber": "2665299592",
+      "articleNumber": "2666806180",
       "dealPrice": 1020000000,
       "exclusiveArea": 84.84,
       "pyeongTypeNumber": 3,
@@ -283,7 +314,7 @@
       "hardSpecialReasons": [],
       "lowFloorOnly": false,
       "normalCandidate": true,
-      "articleDetailUrl": "https://fin.land.naver.com/articles/2665299592",
+      "articleDetailUrl": "https://fin.land.naver.com/articles/2666806180",
       "moveInRaw": "2027년 02월 05일",
       "moveInRawAlternatives": [
         "2027년 02월 05일"
@@ -395,11 +426,42 @@
       "moveInStatus": "PENDING",
       "moveInReason": "협의/임차인/임대조건 또는 상충 정보: 명도 확인 필요",
       "moveInCandidate": false
+    },
+    {
+      "articleNumber": "2666832034",
+      "dealPrice": 1130000000,
+      "exclusiveArea": 84.84,
+      "pyeongTypeNumber": 3,
+      "dongName": "701",
+      "floorText": "중/15층",
+      "description": null,
+      "detailFound": true,
+      "detailSkipped": null,
+      "detailError": null,
+      "specialReasons": [],
+      "hardSpecialReasons": [],
+      "lowFloorOnly": false,
+      "normalCandidate": true,
+      "articleDetailUrl": "https://fin.land.naver.com/articles/2666832034",
+      "moveInRaw": "즉시입주 협의 가능",
+      "moveInRawAlternatives": [
+        "즉시입주 협의 가능"
+      ],
+      "moveInDate": null,
+      "moveInDatePrecision": null,
+      "moveInImmediate": true,
+      "leaseExpiryRaw": [],
+      "leaseExpiryDate": null,
+      "existingDepositRaw": null,
+      "moveInDeadline": "2027-02-28",
+      "moveInStatus": "PENDING",
+      "moveInReason": "협의/임차인/임대조건 또는 상충 정보: 명도 확인 필요",
+      "moveInCandidate": false
     }
   ],
   "moveInCandidates": [
     {
-      "articleNumber": "2665299592",
+      "articleNumber": "2666806180",
       "dealPrice": 1020000000,
       "exclusiveArea": 84.84,
       "pyeongTypeNumber": 3,
@@ -413,7 +475,7 @@
       "hardSpecialReasons": [],
       "lowFloorOnly": false,
       "normalCandidate": true,
-      "articleDetailUrl": "https://fin.land.naver.com/articles/2665299592",
+      "articleDetailUrl": "https://fin.land.naver.com/articles/2666806180",
       "moveInRaw": "2027년 02월 05일",
       "moveInRawAlternatives": [
         "2027년 02월 05일"
