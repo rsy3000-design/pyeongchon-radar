@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.1",
   "type": "pyeongchon_radar_target",
-  "collectedAtKST": "2026-12-10T07:09:10+09:00",
+  "collectedAtKST": "2026-12-11T07:00:44+09:00",
   "name": "공작성일",
   "targetLabel": "79㎡",
   "complexNumber": 1462,
@@ -87,7 +87,7 @@
       "description": null,
       "detailFound": false,
       "detailSkipped": null,
-      "detailError": "ValueError: 매물 상세 원문 확인 실패 (HTTP 200)",
+      "detailError": "TimeoutError: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://fin.land.naver.com/articles/2664694629\", waiting until \"domcontentloaded\"\n",
       "specialReasons": [],
       "hardSpecialReasons": [],
       "lowFloorOnly": false,
