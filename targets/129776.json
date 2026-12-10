@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.1",
   "type": "pyeongchon_radar_target",
-  "collectedAtKST": "2026-12-10T07:09:10+09:00",
+  "collectedAtKST": "2026-12-11T07:00:44+09:00",
   "name": "과천제이드자이",
   "targetLabel": "59A·59C",
   "complexNumber": 129776,
@@ -18,7 +18,7 @@
   "qualityStatus": "OK",
   "qualityFlags": [],
   "asking": {
-    "count": 43,
+    "count": 42,
     "countUnit": "unique_article_number",
     "minPrice": 1790000000,
     "maxPrice": 2150000000,
@@ -29,7 +29,7 @@
         "typeLabel": "59A",
         "pyeongTypeNumber": 5,
         "complete": true,
-        "advertisementCount": 26,
+        "advertisementCount": 27,
         "expectedGroupCount": 14,
         "collectedGroupCount": 14,
         "pagesRead": 1,
@@ -40,7 +40,7 @@
         "typeLabel": "59C",
         "pyeongTypeNumber": 4,
         "complete": true,
-        "advertisementCount": 17,
+        "advertisementCount": 15,
         "expectedGroupCount": 9,
         "collectedGroupCount": 9,
         "pagesRead": 1,
@@ -49,8 +49,8 @@
       }
     },
     "typeAdvertisementCounts": {
-      "59A": 26,
-      "59C": 17
+      "59A": 27,
+      "59C": 15
     },
     "typeGroupCounts": {
       "59A": 14,
@@ -349,7 +349,7 @@
       "brokerageName": "열린공인중개사사무소",
       "cpId": "bizmk",
       "articleConfirmDate": "2026-11-18",
-      "groupId": "2666827286",
+      "groupId": "2667047088",
       "source": "complex/article/list",
       "basicInfoFound": true
     },
@@ -395,7 +395,7 @@
       "brokerageName": "서진공인중개사사무소",
       "cpId": "SERVE",
       "articleConfirmDate": "2026-11-20",
-      "groupId": "2666827286",
+      "groupId": "2667047088",
       "source": "complex/article/list",
       "basicInfoFound": true
     },
@@ -441,7 +441,53 @@
       "brokerageName": "과천제이드자이공인중개사사무소",
       "cpId": "bizmk",
       "articleConfirmDate": "2026-12-09",
-      "groupId": "2666827286",
+      "groupId": "2667047088",
+      "source": "complex/article/list",
+      "basicInfoFound": true
+    },
+    {
+      "articleNumber": "2667047088",
+      "dealPrice": 1820000000,
+      "exclusiveArea": 59.99,
+      "pyeongTypeNumber": 5,
+      "dongName": "905",
+      "floorText": "2/15층",
+      "description": "급매옵션로얄동저층매물지식정보타운 위치한 신축 아파트입주가능",
+      "detailFound": false,
+      "detailSkipped": "sell_radar_list_api_only",
+      "detailError": null,
+      "specialReasons": [
+        "저층"
+      ],
+      "hardSpecialReasons": [],
+      "lowFloorOnly": true,
+      "normalCandidate": false,
+      "articleDetailUrl": "https://fin.land.naver.com/articles/2667047088",
+      "moveInRaw": null,
+      "moveInRawAlternatives": [],
+      "moveInDate": null,
+      "moveInDatePrecision": null,
+      "moveInImmediate": false,
+      "leaseExpiryRaw": [],
+      "leaseExpiryDate": null,
+      "existingDepositRaw": null,
+      "moveInDeadline": "2027-02-28",
+      "moveInStatus": "NOT_APPLICABLE",
+      "moveInReason": "매도 비교용: 평촌 입주기한 필터 미적용",
+      "moveInCandidate": false,
+      "complexNumber": 129776,
+      "typeLabel": "59A",
+      "typeVerified": true,
+      "supplyArea": 82.71,
+      "supplySpaceName": "82A",
+      "exclusiveSpaceName": "59.99A",
+      "rawDealPrice": 1820000000,
+      "tradeType": "A1",
+      "direction": "WS",
+      "brokerageName": "삼천리공인중개사무소",
+      "cpId": "bizmk",
+      "articleConfirmDate": "2026-12-10",
+      "groupId": "2667047088",
       "source": "complex/article/list",
       "basicInfoFound": true
     },
@@ -670,52 +716,6 @@
       "cpId": "ten",
       "articleConfirmDate": "2026-12-09",
       "groupId": "2667011907",
-      "source": "complex/article/list",
-      "basicInfoFound": true
-    },
-    {
-      "articleNumber": "2660919780",
-      "dealPrice": 1850000000,
-      "exclusiveArea": 59.99,
-      "pyeongTypeNumber": 4,
-      "dongName": "903",
-      "floorText": "저/15층",
-      "description": "쿼드러플역세권의 가치.선호도높은59C타입.생활동선 편하고 공원인접",
-      "detailFound": false,
-      "detailSkipped": "sell_radar_list_api_only",
-      "detailError": null,
-      "specialReasons": [
-        "저층"
-      ],
-      "hardSpecialReasons": [],
-      "lowFloorOnly": true,
-      "normalCandidate": false,
-      "articleDetailUrl": "https://fin.land.naver.com/articles/2660919780",
-      "moveInRaw": null,
-      "moveInRawAlternatives": [],
-      "moveInDate": null,
-      "moveInDatePrecision": null,
-      "moveInImmediate": false,
-      "leaseExpiryRaw": [],
-      "leaseExpiryDate": null,
-      "existingDepositRaw": null,
-      "moveInDeadline": "2027-02-28",
-      "moveInStatus": "NOT_APPLICABLE",
-      "moveInReason": "매도 비교용: 평촌 입주기한 필터 미적용",
-      "moveInCandidate": false,
-      "complexNumber": 129776,
-      "typeLabel": "59C",
-      "typeVerified": true,
-      "supplyArea": 82.71,
-      "supplySpaceName": "82C",
-      "exclusiveSpaceName": "59.99C",
-      "rawDealPrice": 1850000000,
-      "tradeType": "A1",
-      "direction": "ES",
-      "brokerageName": "과천파트너공인중개사사무소",
-      "cpId": "bizmk",
-      "articleConfirmDate": "2026-11-10",
-      "groupId": "2665810790",
       "source": "complex/article/list",
       "basicInfoFound": true
     },
@@ -1522,50 +1522,6 @@
       "basicInfoFound": true
     },
     {
-      "articleNumber": "2660890673",
-      "dealPrice": 1900000000,
-      "exclusiveArea": 59.99,
-      "pyeongTypeNumber": 4,
-      "dongName": "901",
-      "floorText": "중/25층",
-      "description": "남서향, 풀옵션, 에어컨4, 김치냉장고빌트인",
-      "detailFound": false,
-      "detailSkipped": "sell_radar_list_api_only",
-      "detailError": null,
-      "specialReasons": [],
-      "hardSpecialReasons": [],
-      "lowFloorOnly": false,
-      "normalCandidate": false,
-      "articleDetailUrl": "https://fin.land.naver.com/articles/2660890673",
-      "moveInRaw": null,
-      "moveInRawAlternatives": [],
-      "moveInDate": null,
-      "moveInDatePrecision": null,
-      "moveInImmediate": false,
-      "leaseExpiryRaw": [],
-      "leaseExpiryDate": null,
-      "existingDepositRaw": null,
-      "moveInDeadline": "2027-02-28",
-      "moveInStatus": "NOT_APPLICABLE",
-      "moveInReason": "매도 비교용: 평촌 입주기한 필터 미적용",
-      "moveInCandidate": false,
-      "complexNumber": 129776,
-      "typeLabel": "59C",
-      "typeVerified": true,
-      "supplyArea": 82.71,
-      "supplySpaceName": "82C",
-      "exclusiveSpaceName": "59.99C",
-      "rawDealPrice": 1900000000,
-      "tradeType": "A1",
-      "direction": "WS",
-      "brokerageName": "대광공인중개사무소",
-      "cpId": "thebiz",
-      "articleConfirmDate": "2026-11-10",
-      "groupId": "2667013395",
-      "source": "complex/article/list",
-      "basicInfoFound": true
-    },
-    {
       "articleNumber": "2661459563",
       "dealPrice": 1900000000,
       "exclusiveArea": 59.99,
@@ -2104,7 +2060,7 @@
       "typeLabel": "59A",
       "pyeongTypeNumber": 5,
       "complete": true,
-      "advertisementCount": 26,
+      "advertisementCount": 27,
       "expectedGroupCount": 14,
       "collectedGroupCount": 14,
       "pagesRead": 1,
@@ -2115,7 +2071,7 @@
       "typeLabel": "59C",
       "pyeongTypeNumber": 4,
       "complete": true,
-      "advertisementCount": 17,
+      "advertisementCount": 15,
       "expectedGroupCount": 9,
       "collectedGroupCount": 9,
       "pagesRead": 1,
@@ -2374,13 +2330,13 @@
         "detailCode": "success",
         "message": "",
         "result": {
-          "seed": "230854d2-62de-46a6-9222-eb42bb666e76",
+          "seed": "109dbb1d-0c29-4204-b067-132885f021d1",
           "lastInfo": [
             0,
-            0.09376811765957849,
-            "2667017200"
+            -19.717800496062704,
+            "2667017095"
           ],
-          "nextPageToken": "WzAuMCwwLjA5Mzc2ODExNzY1OTU3ODQ5LCIyNjY3MDE3MjAwIl0",
+          "nextPageToken": "WzAuMCwtMTkuNzE3ODAwNDk2MDYyNzA0LCIyNjY3MDE3MDk1Il0",
           "hasNextPage": false,
           "totalCount": 14,
           "list": [
@@ -2388,7 +2344,7 @@
               "representativeArticleInfo": {
                 "complexName": "과천제이드자이",
                 "complexNumber": 129776,
-                "articleNumber": "2666827286",
+                "articleNumber": "2667047088",
                 "articleName": "과천제이드자이",
                 "dongName": "905",
                 "tradeType": "A1",
@@ -2412,154 +2368,40 @@
                 "verificationInfo": {
                   "verificationType": "OWNER",
                   "isAssociationArticle": false,
-                  "exposureStartDate": "2026-12-09",
-                  "articleConfirmDate": "2026-12-09"
+                  "exposureStartDate": "2026-12-10",
+                  "articleConfirmDate": "2026-12-10"
                 },
                 "brokerInfo": {
                   "cpId": "bizmk",
-                  "brokerageName": "과천제이드자이공인중개사사무소",
+                  "brokerageName": "삼천리공인중개사무소",
                   "brokerName": "매경부동산",
                   "cpOutLinkType": "CP_NAME"
                 },
                 "articleDetail": {
-                  "direction": "EE",
+                  "direction": "WS",
                   "directionStandard": "거실 기준",
-                  "articleFeatureDescription": "급매수준, 강추 과천내 소형평수, 학운좋은집,",
+                  "articleFeatureDescription": "급매옵션로얄동저층매물지식정보타운 위치한 신축 아파트입주가능",
                   "directTrade": false,
-                  "floorInfo": "저/15",
+                  "floorInfo": "2/15",
                   "floorDetailInfo": {
-                    "targetFloor": "저",
+                    "targetFloor": "2",
                     "totalFloor": "15",
                     "groundTotalFloor": "-",
                     "undergroundTotalFloor": "-",
-                    "floorType": "20",
+                    "floorType": "10",
                     "residenceType": "1"
                   },
                   "isSafeLessorOfHug": false
                 },
                 "articleMediaDto": {
-                  "imageUrl": "https://landthumb-phinf.pstatic.net/20261209_96/1796776583848b55bY_JPEG/2666827286_20261209093621951186.jpg",
-                  "imageType": "10",
-                  "imageCount": 9,
+                  "imageCount": 0,
                   "isVrExposed": false,
-                  "photos": [
-                    {
-                      "imageId": "2666827286@20261209093621951186",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_96/1796776583848b55bY_JPEG/2666827286_20261209093621951186.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666827286@20261209093621951193",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_248/1796776583855LJfsL_JPEG/2666827286_20261209093621951193.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666827286@20261209093621951194",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_91/1796776583848Sw5Pl_JPEG/2666827286_20261209093621951194.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666827286@20261209093621951195",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_223/1796776583848SriQ9_JPEG/2666827286_20261209093621951195.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666827286@20261209093621951196",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_83/179677658385297zvD_JPEG/2666827286_20261209093621951196.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666827286@20261209093621951198",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_105/1796776583852gOW04_JPEG/2666827286_20261209093621951198.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666827286@20261209093621951200",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_285/1796776583852yc0qm_JPEG/2666827286_20261209093621951200.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666827286@20261209093621951201",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_219/1796776583852h7vVn_JPEG/2666827286_20261209093621951201.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666827286@20261209093621951202",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_46/1796776584201DncIg_JPEG/2666827286_20261209093621951202.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    }
-                  ]
+                  "photos": []
                 },
                 "articleMedia": {
-                  "imageUrl": "https://landthumb-phinf.pstatic.net/20261209_96/1796776583848b55bY_JPEG/2666827286_20261209093621951186.jpg",
-                  "imageType": "10",
-                  "imageCount": 9,
+                  "imageCount": 0,
                   "isVrExposed": false,
-                  "photos": [
-                    {
-                      "imageId": "2666827286@20261209093621951186",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_96/1796776583848b55bY_JPEG/2666827286_20261209093621951186.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666827286@20261209093621951193",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_248/1796776583855LJfsL_JPEG/2666827286_20261209093621951193.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666827286@20261209093621951194",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_91/1796776583848Sw5Pl_JPEG/2666827286_20261209093621951194.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666827286@20261209093621951195",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_223/1796776583848SriQ9_JPEG/2666827286_20261209093621951195.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666827286@20261209093621951196",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_83/179677658385297zvD_JPEG/2666827286_20261209093621951196.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666827286@20261209093621951198",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_105/1796776583852gOW04_JPEG/2666827286_20261209093621951198.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666827286@20261209093621951200",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_285/1796776583852yc0qm_JPEG/2666827286_20261209093621951200.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666827286@20261209093621951201",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_219/1796776583852h7vVn_JPEG/2666827286_20261209093621951201.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666827286@20261209093621951202",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_46/1796776584201DncIg_JPEG/2666827286_20261209093621951202.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    }
-                  ]
+                  "photos": []
                 },
                 "address": {
                   "city": "경기도",
@@ -2575,7 +2417,7 @@
                   "dealPrice": 1820000000,
                   "warrantyPrice": 0,
                   "rentPrice": 0,
-                  "managementFeeAmount": 300000,
+                  "managementFeeAmount": 250000,
                   "priceChangeStatus": 0
                 }
               },
@@ -2598,9 +2440,90 @@
                     "maxPrice": 0
                   }
                 },
-                "realtorCount": 3,
+                "realtorCount": 4,
                 "directTradeCount": 0,
                 "articleInfoList": [
+                  {
+                    "complexName": "과천제이드자이",
+                    "complexNumber": 129776,
+                    "articleNumber": "2667047088",
+                    "articleName": "과천제이드자이",
+                    "dongName": "905",
+                    "tradeType": "A1",
+                    "realEstateType": "A01",
+                    "spaceInfo": {
+                      "supplySpace": 82.71,
+                      "contractSpace": 122.77,
+                      "exclusiveSpace": 59.99,
+                      "landSpace": 27500,
+                      "floorSpace": 0,
+                      "supplySpaceName": "82A",
+                      "exclusiveSpaceName": "59.99A",
+                      "nameType": "A"
+                    },
+                    "landInfo": {},
+                    "buildingInfo": {
+                      "buildingConjunctionDateType": "CDY01",
+                      "buildingConjunctionDate": "20211224",
+                      "approvalElapsedYear": 5
+                    },
+                    "verificationInfo": {
+                      "verificationType": "OWNER",
+                      "isAssociationArticle": false,
+                      "exposureStartDate": "2026-12-10",
+                      "articleConfirmDate": "2026-12-10"
+                    },
+                    "brokerInfo": {
+                      "cpId": "bizmk",
+                      "brokerageName": "삼천리공인중개사무소",
+                      "brokerName": "매경부동산",
+                      "cpOutLinkType": "CP_NAME"
+                    },
+                    "articleDetail": {
+                      "direction": "WS",
+                      "directionStandard": "거실 기준",
+                      "articleFeatureDescription": "급매옵션로얄동저층매물지식정보타운 위치한 신축 아파트입주가능",
+                      "directTrade": false,
+                      "floorInfo": "2/15",
+                      "floorDetailInfo": {
+                        "targetFloor": "2",
+                        "totalFloor": "15",
+                        "groundTotalFloor": "-",
+                        "undergroundTotalFloor": "-",
+                        "floorType": "10",
+                        "residenceType": "1"
+                      },
+                      "isSafeLessorOfHug": false
+                    },
+                    "articleMediaDto": {
+                      "imageCount": 0,
+                      "isVrExposed": false,
+                      "photos": []
+                    },
+                    "articleMedia": {
+                      "imageCount": 0,
+                      "isVrExposed": false,
+                      "photos": []
+                    },
+                    "address": {
+                      "city": "경기도",
+                      "division": "과천시",
+                      "sector": "갈현동",
+                      "legalDivisionNumber": "4129010300",
+                      "coordinates": {
+                        "xCoordinate": 126.981992,
+                        "yCoordinate": 37.40601
+                      }
+                    },
+                    "priceInfo": {
+                      "dealPrice": 1820000000,
+                      "warrantyPrice": 0,
+                      "rentPrice": 0,
+                      "managementFeeAmount": 250000,
+                      "priceChangeStatus": 0
+                    },
+                    "haveFavorite": false
+                  },
                   {
                     "complexName": "과천제이드자이",
                     "complexNumber": 129776,
@@ -2959,214 +2882,6 @@
                     "haveFavorite": false
                   }
                 ]
-              }
-            },
-            {
-              "representativeArticleInfo": {
-                "complexName": "과천제이드자이",
-                "complexNumber": 129776,
-                "articleNumber": "2666950739",
-                "articleName": "과천제이드자이",
-                "dongName": "905",
-                "tradeType": "A1",
-                "realEstateType": "A01",
-                "spaceInfo": {
-                  "supplySpace": 82.71,
-                  "contractSpace": 122.77,
-                  "exclusiveSpace": 59.99,
-                  "landSpace": 27500,
-                  "floorSpace": 0,
-                  "supplySpaceName": "82A",
-                  "exclusiveSpaceName": "59.99A",
-                  "nameType": "A"
-                },
-                "landInfo": {},
-                "buildingInfo": {
-                  "buildingConjunctionDateType": "CDY01",
-                  "buildingConjunctionDate": "20211224",
-                  "approvalElapsedYear": 5
-                },
-                "verificationInfo": {
-                  "verificationType": "OWNER",
-                  "isAssociationArticle": false,
-                  "exposureStartDate": "2026-12-09",
-                  "articleConfirmDate": "2026-12-09"
-                },
-                "brokerInfo": {
-                  "cpId": "bizmk",
-                  "brokerageName": "과천제이드자이공인중개사사무소",
-                  "brokerName": "매경부동산",
-                  "cpOutLinkType": "CP_NAME"
-                },
-                "articleDetail": {
-                  "direction": "EE",
-                  "directionStandard": "거실 기준",
-                  "articleFeatureDescription": "강추 과천내 소형평수,",
-                  "directTrade": false,
-                  "floorInfo": "저/15",
-                  "floorDetailInfo": {
-                    "targetFloor": "저",
-                    "totalFloor": "15",
-                    "groundTotalFloor": "-",
-                    "undergroundTotalFloor": "-",
-                    "floorType": "20",
-                    "residenceType": "1"
-                  },
-                  "isSafeLessorOfHug": false
-                },
-                "articleMediaDto": {
-                  "imageUrl": "https://landthumb-phinf.pstatic.net/20261209_64/1796789190794Kvsd1_JPEG/2666950739_20261209130629179436.jpg",
-                  "imageType": "10",
-                  "imageCount": 10,
-                  "isVrExposed": false,
-                  "photos": [
-                    {
-                      "imageId": "2666950739@20261209130629179417",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_228/1796789190791v4s3h_JPEG/2666950739_20261209130629179417.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666950739@20261209130629179434",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_182/1796789190792SNYNM_JPEG/2666950739_20261209130629179434.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666950739@20261209130629179436",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_64/1796789190794Kvsd1_JPEG/2666950739_20261209130629179436.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666950739@20261209130629179437",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_111/17967891907936CFFU_JPEG/2666950739_20261209130629179437.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666950739@20261209130629179442",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_298/1796789190792W0QGr_JPEG/2666950739_20261209130629179442.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666950739@20261209130629179444",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_96/1796789190799XBBMa_JPEG/2666950739_20261209130629179444.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666950739@20261209130629179446",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_234/1796789190797COtYo_JPEG/2666950739_20261209130629179446.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666950739@20261209130629179448",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_232/17967891907954WDdA_JPEG/2666950739_20261209130629179448.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666950739@20261209130629179449",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_6/1796789191112SJtci_JPEG/2666950739_20261209130629179449.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666950739@20261209130629179450",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_268/1796789191117q64VD_JPEG/2666950739_20261209130629179450.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    }
-                  ]
-                },
-                "articleMedia": {
-                  "imageUrl": "https://landthumb-phinf.pstatic.net/20261209_64/1796789190794Kvsd1_JPEG/2666950739_20261209130629179436.jpg",
-                  "imageType": "10",
-                  "imageCount": 10,
-                  "isVrExposed": false,
-                  "photos": [
-                    {
-                      "imageId": "2666950739@20261209130629179417",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_228/1796789190791v4s3h_JPEG/2666950739_20261209130629179417.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666950739@20261209130629179434",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_182/1796789190792SNYNM_JPEG/2666950739_20261209130629179434.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666950739@20261209130629179436",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_64/1796789190794Kvsd1_JPEG/2666950739_20261209130629179436.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666950739@20261209130629179437",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_111/17967891907936CFFU_JPEG/2666950739_20261209130629179437.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666950739@20261209130629179442",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_298/1796789190792W0QGr_JPEG/2666950739_20261209130629179442.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666950739@20261209130629179444",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_96/1796789190799XBBMa_JPEG/2666950739_20261209130629179444.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666950739@20261209130629179446",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_234/1796789190797COtYo_JPEG/2666950739_20261209130629179446.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666950739@20261209130629179448",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_232/17967891907954WDdA_JPEG/2666950739_20261209130629179448.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666950739@20261209130629179449",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_6/1796789191112SJtci_JPEG/2666950739_20261209130629179449.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    },
-                    {
-                      "imageId": "2666950739@20261209130629179450",
-                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_268/1796789191117q64VD_JPEG/2666950739_20261209130629179450.jpg",
-                      "imageType": "10",
-                      "isVrExposed": false
-                    }
-                  ]
-                },
-                "address": {
-                  "city": "경기도",
-                  "division": "과천시",
-                  "sector": "갈현동",
-                  "legalDivisionNumber": "4129010300",
-                  "coordinates": {
-                    "xCoordinate": 126.981992,
-                    "yCoordinate": 37.40601
-                  }
-                },
-                "priceInfo": {
-                  "dealPrice": 1850000000,
-                  "warrantyPrice": 0,
-                  "rentPrice": 0,
-                  "managementFeeAmount": 300000,
-                  "priceChangeStatus": 0
-                }
               }
             },
             {
@@ -3741,6 +3456,214 @@
               "representativeArticleInfo": {
                 "complexName": "과천제이드자이",
                 "complexNumber": 129776,
+                "articleNumber": "2666950739",
+                "articleName": "과천제이드자이",
+                "dongName": "905",
+                "tradeType": "A1",
+                "realEstateType": "A01",
+                "spaceInfo": {
+                  "supplySpace": 82.71,
+                  "contractSpace": 122.77,
+                  "exclusiveSpace": 59.99,
+                  "landSpace": 27500,
+                  "floorSpace": 0,
+                  "supplySpaceName": "82A",
+                  "exclusiveSpaceName": "59.99A",
+                  "nameType": "A"
+                },
+                "landInfo": {},
+                "buildingInfo": {
+                  "buildingConjunctionDateType": "CDY01",
+                  "buildingConjunctionDate": "20211224",
+                  "approvalElapsedYear": 5
+                },
+                "verificationInfo": {
+                  "verificationType": "OWNER",
+                  "isAssociationArticle": false,
+                  "exposureStartDate": "2026-12-09",
+                  "articleConfirmDate": "2026-12-09"
+                },
+                "brokerInfo": {
+                  "cpId": "bizmk",
+                  "brokerageName": "과천제이드자이공인중개사사무소",
+                  "brokerName": "매경부동산",
+                  "cpOutLinkType": "CP_NAME"
+                },
+                "articleDetail": {
+                  "direction": "EE",
+                  "directionStandard": "거실 기준",
+                  "articleFeatureDescription": "강추 과천내 소형평수,",
+                  "directTrade": false,
+                  "floorInfo": "저/15",
+                  "floorDetailInfo": {
+                    "targetFloor": "저",
+                    "totalFloor": "15",
+                    "groundTotalFloor": "-",
+                    "undergroundTotalFloor": "-",
+                    "floorType": "20",
+                    "residenceType": "1"
+                  },
+                  "isSafeLessorOfHug": false
+                },
+                "articleMediaDto": {
+                  "imageUrl": "https://landthumb-phinf.pstatic.net/20261209_64/1796789190794Kvsd1_JPEG/2666950739_20261209130629179436.jpg",
+                  "imageType": "10",
+                  "imageCount": 10,
+                  "isVrExposed": false,
+                  "photos": [
+                    {
+                      "imageId": "2666950739@20261209130629179417",
+                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_228/1796789190791v4s3h_JPEG/2666950739_20261209130629179417.jpg",
+                      "imageType": "10",
+                      "isVrExposed": false
+                    },
+                    {
+                      "imageId": "2666950739@20261209130629179434",
+                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_182/1796789190792SNYNM_JPEG/2666950739_20261209130629179434.jpg",
+                      "imageType": "10",
+                      "isVrExposed": false
+                    },
+                    {
+                      "imageId": "2666950739@20261209130629179436",
+                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_64/1796789190794Kvsd1_JPEG/2666950739_20261209130629179436.jpg",
+                      "imageType": "10",
+                      "isVrExposed": false
+                    },
+                    {
+                      "imageId": "2666950739@20261209130629179437",
+                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_111/17967891907936CFFU_JPEG/2666950739_20261209130629179437.jpg",
+                      "imageType": "10",
+                      "isVrExposed": false
+                    },
+                    {
+                      "imageId": "2666950739@20261209130629179442",
+                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_298/1796789190792W0QGr_JPEG/2666950739_20261209130629179442.jpg",
+                      "imageType": "10",
+                      "isVrExposed": false
+                    },
+                    {
+                      "imageId": "2666950739@20261209130629179444",
+                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_96/1796789190799XBBMa_JPEG/2666950739_20261209130629179444.jpg",
+                      "imageType": "10",
+                      "isVrExposed": false
+                    },
+                    {
+                      "imageId": "2666950739@20261209130629179446",
+                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_234/1796789190797COtYo_JPEG/2666950739_20261209130629179446.jpg",
+                      "imageType": "10",
+                      "isVrExposed": false
+                    },
+                    {
+                      "imageId": "2666950739@20261209130629179448",
+                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_232/17967891907954WDdA_JPEG/2666950739_20261209130629179448.jpg",
+                      "imageType": "10",
+                      "isVrExposed": false
+                    },
+                    {
+                      "imageId": "2666950739@20261209130629179449",
+                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_6/1796789191112SJtci_JPEG/2666950739_20261209130629179449.jpg",
+                      "imageType": "10",
+                      "isVrExposed": false
+                    },
+                    {
+                      "imageId": "2666950739@20261209130629179450",
+                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_268/1796789191117q64VD_JPEG/2666950739_20261209130629179450.jpg",
+                      "imageType": "10",
+                      "isVrExposed": false
+                    }
+                  ]
+                },
+                "articleMedia": {
+                  "imageUrl": "https://landthumb-phinf.pstatic.net/20261209_64/1796789190794Kvsd1_JPEG/2666950739_20261209130629179436.jpg",
+                  "imageType": "10",
+                  "imageCount": 10,
+                  "isVrExposed": false,
+                  "photos": [
+                    {
+                      "imageId": "2666950739@20261209130629179417",
+                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_228/1796789190791v4s3h_JPEG/2666950739_20261209130629179417.jpg",
+                      "imageType": "10",
+                      "isVrExposed": false
+                    },
+                    {
+                      "imageId": "2666950739@20261209130629179434",
+                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_182/1796789190792SNYNM_JPEG/2666950739_20261209130629179434.jpg",
+                      "imageType": "10",
+                      "isVrExposed": false
+                    },
+                    {
+                      "imageId": "2666950739@20261209130629179436",
+                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_64/1796789190794Kvsd1_JPEG/2666950739_20261209130629179436.jpg",
+                      "imageType": "10",
+                      "isVrExposed": false
+                    },
+                    {
+                      "imageId": "2666950739@20261209130629179437",
+                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_111/17967891907936CFFU_JPEG/2666950739_20261209130629179437.jpg",
+                      "imageType": "10",
+                      "isVrExposed": false
+                    },
+                    {
+                      "imageId": "2666950739@20261209130629179442",
+                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_298/1796789190792W0QGr_JPEG/2666950739_20261209130629179442.jpg",
+                      "imageType": "10",
+                      "isVrExposed": false
+                    },
+                    {
+                      "imageId": "2666950739@20261209130629179444",
+                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_96/1796789190799XBBMa_JPEG/2666950739_20261209130629179444.jpg",
+                      "imageType": "10",
+                      "isVrExposed": false
+                    },
+                    {
+                      "imageId": "2666950739@20261209130629179446",
+                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_234/1796789190797COtYo_JPEG/2666950739_20261209130629179446.jpg",
+                      "imageType": "10",
+                      "isVrExposed": false
+                    },
+                    {
+                      "imageId": "2666950739@20261209130629179448",
+                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_232/17967891907954WDdA_JPEG/2666950739_20261209130629179448.jpg",
+                      "imageType": "10",
+                      "isVrExposed": false
+                    },
+                    {
+                      "imageId": "2666950739@20261209130629179449",
+                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_6/1796789191112SJtci_JPEG/2666950739_20261209130629179449.jpg",
+                      "imageType": "10",
+                      "isVrExposed": false
+                    },
+                    {
+                      "imageId": "2666950739@20261209130629179450",
+                      "imagePath": "https://landthumb-phinf.pstatic.net/20261209_268/1796789191117q64VD_JPEG/2666950739_20261209130629179450.jpg",
+                      "imageType": "10",
+                      "isVrExposed": false
+                    }
+                  ]
+                },
+                "address": {
+                  "city": "경기도",
+                  "division": "과천시",
+                  "sector": "갈현동",
+                  "legalDivisionNumber": "4129010300",
+                  "coordinates": {
+                    "xCoordinate": 126.981992,
+                    "yCoordinate": 37.40601
+                  }
+                },
+                "priceInfo": {
+                  "dealPrice": 1850000000,
+                  "warrantyPrice": 0,
+                  "rentPrice": 0,
+                  "managementFeeAmount": 300000,
+                  "priceChangeStatus": 0
+                }
+              }
+            },
+            {
+              "representativeArticleInfo": {
+                "complexName": "과천제이드자이",
+                "complexNumber": 129776,
                 "articleNumber": "2667013097",
                 "articleName": "과천제이드자이",
                 "dongName": "901",
@@ -4285,6 +4208,477 @@
               "representativeArticleInfo": {
                 "complexName": "과천제이드자이",
                 "complexNumber": 129776,
+                "articleNumber": "2667011907",
+                "articleName": "과천제이드자이",
+                "dongName": "902",
+                "tradeType": "A1",
+                "realEstateType": "A01",
+                "spaceInfo": {
+                  "supplySpace": 82.71,
+                  "contractSpace": 122.77,
+                  "exclusiveSpace": 59.99,
+                  "landSpace": 27500,
+                  "floorSpace": 0,
+                  "supplySpaceName": "82A",
+                  "exclusiveSpaceName": "59.99A",
+                  "nameType": "A"
+                },
+                "landInfo": {},
+                "buildingInfo": {
+                  "buildingConjunctionDateType": "CDY01",
+                  "buildingConjunctionDate": "20211224",
+                  "approvalElapsedYear": 5
+                },
+                "verificationInfo": {
+                  "verificationType": "OWNER",
+                  "isAssociationArticle": false,
+                  "exposureStartDate": "2026-12-09",
+                  "articleConfirmDate": "2026-12-09"
+                },
+                "brokerInfo": {
+                  "cpId": "ten",
+                  "brokerageName": "공작LG공인중개사사무소",
+                  "brokerName": "텐컴즈",
+                  "cpOutLinkType": "CP_NAME"
+                },
+                "articleDetail": {
+                  "direction": "WS",
+                  "directionStandard": "거실 기준",
+                  "articleFeatureDescription": "추천.옵션좋음.이쁜집.입주협의",
+                  "directTrade": false,
+                  "floorInfo": "저/25",
+                  "floorDetailInfo": {
+                    "targetFloor": "저",
+                    "totalFloor": "25",
+                    "groundTotalFloor": "-",
+                    "undergroundTotalFloor": "-",
+                    "floorType": "20",
+                    "residenceType": "1"
+                  },
+                  "isSafeLessorOfHug": false
+                },
+                "articleMediaDto": {
+                  "imageCount": 0,
+                  "isVrExposed": false,
+                  "photos": []
+                },
+                "articleMedia": {
+                  "imageCount": 0,
+                  "isVrExposed": false,
+                  "photos": []
+                },
+                "address": {
+                  "city": "경기도",
+                  "division": "과천시",
+                  "sector": "갈현동",
+                  "legalDivisionNumber": "4129010300",
+                  "coordinates": {
+                    "xCoordinate": 126.981204,
+                    "yCoordinate": 37.40659
+                  }
+                },
+                "priceInfo": {
+                  "dealPrice": 1830000000,
+                  "warrantyPrice": 0,
+                  "rentPrice": 0,
+                  "managementFeeAmount": 230000,
+                  "priceChangeStatus": 0
+                }
+              },
+              "duplicatedArticleInfo": {
+                "representativePriceInfo": {
+                  "dealPrice": {
+                    "minPrice": 1800000000,
+                    "maxPrice": 1830000000
+                  },
+                  "warrantyPrice": {
+                    "minPrice": 0,
+                    "maxPrice": 0
+                  },
+                  "rentPrice": {
+                    "minPrice": 0,
+                    "maxPrice": 0
+                  },
+                  "premiumPrice": {
+                    "minPrice": 0,
+                    "maxPrice": 0
+                  }
+                },
+                "realtorCount": 3,
+                "directTradeCount": 0,
+                "articleInfoList": [
+                  {
+                    "complexName": "과천제이드자이",
+                    "complexNumber": 129776,
+                    "articleNumber": "2667011907",
+                    "articleName": "과천제이드자이",
+                    "dongName": "902",
+                    "tradeType": "A1",
+                    "realEstateType": "A01",
+                    "spaceInfo": {
+                      "supplySpace": 82.71,
+                      "contractSpace": 122.77,
+                      "exclusiveSpace": 59.99,
+                      "landSpace": 27500,
+                      "floorSpace": 0,
+                      "supplySpaceName": "82A",
+                      "exclusiveSpaceName": "59.99A",
+                      "nameType": "A"
+                    },
+                    "landInfo": {},
+                    "buildingInfo": {
+                      "buildingConjunctionDateType": "CDY01",
+                      "buildingConjunctionDate": "20211224",
+                      "approvalElapsedYear": 5
+                    },
+                    "verificationInfo": {
+                      "verificationType": "OWNER",
+                      "isAssociationArticle": false,
+                      "exposureStartDate": "2026-12-09",
+                      "articleConfirmDate": "2026-12-09"
+                    },
+                    "brokerInfo": {
+                      "cpId": "ten",
+                      "brokerageName": "공작LG공인중개사사무소",
+                      "brokerName": "텐컴즈",
+                      "cpOutLinkType": "CP_NAME"
+                    },
+                    "articleDetail": {
+                      "direction": "WS",
+                      "directionStandard": "거실 기준",
+                      "articleFeatureDescription": "추천.옵션좋음.이쁜집.입주협의",
+                      "directTrade": false,
+                      "floorInfo": "저/25",
+                      "floorDetailInfo": {
+                        "targetFloor": "저",
+                        "totalFloor": "25",
+                        "groundTotalFloor": "-",
+                        "undergroundTotalFloor": "-",
+                        "floorType": "20",
+                        "residenceType": "1"
+                      },
+                      "isSafeLessorOfHug": false
+                    },
+                    "articleMediaDto": {
+                      "imageCount": 0,
+                      "isVrExposed": false,
+                      "photos": []
+                    },
+                    "articleMedia": {
+                      "imageCount": 0,
+                      "isVrExposed": false,
+                      "photos": []
+                    },
+                    "address": {
+                      "city": "경기도",
+                      "division": "과천시",
+                      "sector": "갈현동",
+                      "legalDivisionNumber": "4129010300",
+                      "coordinates": {
+                        "xCoordinate": 126.981204,
+                        "yCoordinate": 37.40659
+                      }
+                    },
+                    "priceInfo": {
+                      "dealPrice": 1830000000,
+                      "warrantyPrice": 0,
+                      "rentPrice": 0,
+                      "managementFeeAmount": 230000,
+                      "priceChangeStatus": 0
+                    },
+                    "haveFavorite": false
+                  },
+                  {
+                    "complexName": "과천제이드자이",
+                    "complexNumber": 129776,
+                    "articleNumber": "2667004648",
+                    "articleName": "과천제이드자이",
+                    "dongName": "902",
+                    "tradeType": "A1",
+                    "realEstateType": "A01",
+                    "spaceInfo": {
+                      "supplySpace": 82.71,
+                      "contractSpace": 122.77,
+                      "exclusiveSpace": 59.99,
+                      "landSpace": 27500,
+                      "floorSpace": 0,
+                      "supplySpaceName": "82A",
+                      "exclusiveSpaceName": "59.99A",
+                      "nameType": "A"
+                    },
+                    "landInfo": {},
+                    "buildingInfo": {
+                      "buildingConjunctionDateType": "CDY01",
+                      "buildingConjunctionDate": "20211224",
+                      "approvalElapsedYear": 5
+                    },
+                    "verificationInfo": {
+                      "verificationType": "OWNER",
+                      "isAssociationArticle": false,
+                      "exposureStartDate": "2026-12-09",
+                      "articleConfirmDate": "2026-12-09"
+                    },
+                    "brokerInfo": {
+                      "cpId": "ten",
+                      "brokerageName": "공작럭키공인중개사사무소",
+                      "brokerName": "텐컴즈",
+                      "cpOutLinkType": "CP_NAME"
+                    },
+                    "articleDetail": {
+                      "direction": "WS",
+                      "directionStandard": "거실 기준",
+                      "articleFeatureDescription": "옵션좋은집 과천율목초중인접 입주협의",
+                      "directTrade": false,
+                      "floorInfo": "저/25",
+                      "floorDetailInfo": {
+                        "targetFloor": "저",
+                        "totalFloor": "25",
+                        "groundTotalFloor": "-",
+                        "undergroundTotalFloor": "-",
+                        "floorType": "20",
+                        "residenceType": "1"
+                      },
+                      "isSafeLessorOfHug": false
+                    },
+                    "articleMediaDto": {
+                      "imageCount": 0,
+                      "isVrExposed": false,
+                      "photos": []
+                    },
+                    "articleMedia": {
+                      "imageCount": 0,
+                      "isVrExposed": false,
+                      "photos": []
+                    },
+                    "address": {
+                      "city": "경기도",
+                      "division": "과천시",
+                      "sector": "갈현동",
+                      "legalDivisionNumber": "4129010300",
+                      "coordinates": {
+                        "xCoordinate": 126.981204,
+                        "yCoordinate": 37.40659
+                      }
+                    },
+                    "priceInfo": {
+                      "dealPrice": 1830000000,
+                      "warrantyPrice": 0,
+                      "rentPrice": 0,
+                      "managementFeeAmount": 300000,
+                      "priceChangeStatus": -1,
+                      "priceChangeHistories": [
+                        {
+                          "modifiedDate": "2026-12-09T15:50:19",
+                          "dealPrice": 1890000000
+                        },
+                        {
+                          "modifiedDate": "2026-12-09T16:02:33",
+                          "dealPrice": 1830000000
+                        }
+                      ]
+                    },
+                    "haveFavorite": false
+                  },
+                  {
+                    "complexName": "과천제이드자이",
+                    "complexNumber": 129776,
+                    "articleNumber": "2663260980",
+                    "articleName": "과천제이드자이",
+                    "dongName": "902",
+                    "tradeType": "A1",
+                    "realEstateType": "A01",
+                    "spaceInfo": {
+                      "supplySpace": 82.71,
+                      "contractSpace": 122.77,
+                      "exclusiveSpace": 59.99,
+                      "landSpace": 27500,
+                      "floorSpace": 0,
+                      "supplySpaceName": "82A",
+                      "exclusiveSpaceName": "59.99A",
+                      "nameType": "A"
+                    },
+                    "landInfo": {},
+                    "buildingInfo": {
+                      "buildingConjunctionDateType": "CDY01",
+                      "buildingConjunctionDate": "20211224",
+                      "approvalElapsedYear": 5
+                    },
+                    "verificationInfo": {
+                      "verificationType": "OWNER",
+                      "isAssociationArticle": false,
+                      "exposureStartDate": "2026-11-21",
+                      "articleConfirmDate": "2026-11-21"
+                    },
+                    "brokerInfo": {
+                      "cpId": "bizmk",
+                      "brokerageName": "과천제이드자이공인중개사사무소",
+                      "brokerName": "매경부동산",
+                      "cpOutLinkType": "CP_NAME"
+                    },
+                    "articleDetail": {
+                      "direction": "WS",
+                      "directionStandard": "거실 기준",
+                      "articleFeatureDescription": "임장가능 ,옵션좋은 예쁜집,",
+                      "directTrade": false,
+                      "floorInfo": "저/25",
+                      "floorDetailInfo": {
+                        "targetFloor": "저",
+                        "totalFloor": "25",
+                        "groundTotalFloor": "-",
+                        "undergroundTotalFloor": "-",
+                        "floorType": "20",
+                        "residenceType": "1"
+                      },
+                      "isSafeLessorOfHug": false
+                    },
+                    "articleMediaDto": {
+                      "imageUrl": "https://landthumb-phinf.pstatic.net/20261209_2/1796795716406gbGfI_JPEG/2663260980_20261209145513765793.jpg",
+                      "imageType": "10",
+                      "imageCount": 8,
+                      "isVrExposed": false,
+                      "photos": [
+                        {
+                          "imageId": "2663260980@20261209145513765778",
+                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_199/1796795716404HjCfq_JPEG/2663260980_20261209145513765778.jpg",
+                          "imageType": "10",
+                          "isVrExposed": false
+                        },
+                        {
+                          "imageId": "2663260980@20261209145513765779",
+                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_291/1796795716404LzpAT_JPEG/2663260980_20261209145513765779.jpg",
+                          "imageType": "10",
+                          "isVrExposed": false
+                        },
+                        {
+                          "imageId": "2663260980@20261209145513765787",
+                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_153/1796795716404N5SlK_JPEG/2663260980_20261209145513765787.jpg",
+                          "imageType": "10",
+                          "isVrExposed": false
+                        },
+                        {
+                          "imageId": "2663260980@20261209145513765789",
+                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_107/17967957164075I1m9_JPEG/2663260980_20261209145513765789.jpg",
+                          "imageType": "10",
+                          "isVrExposed": false
+                        },
+                        {
+                          "imageId": "2663260980@20261209145513765791",
+                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_145/1796795716409bds5W_JPEG/2663260980_20261209145513765791.jpg",
+                          "imageType": "10",
+                          "isVrExposed": false
+                        },
+                        {
+                          "imageId": "2663260980@20261209145513765793",
+                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_2/1796795716406gbGfI_JPEG/2663260980_20261209145513765793.jpg",
+                          "imageType": "10",
+                          "isVrExposed": false
+                        },
+                        {
+                          "imageId": "2663260980@20261209145513765794",
+                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_127/1796795716736Cwkq2_JPEG/2663260980_20261209145513765794.jpg",
+                          "imageType": "10",
+                          "isVrExposed": false
+                        },
+                        {
+                          "imageId": "2663260980@20261209145513765795",
+                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_228/1796795716744DkOYB_JPEG/2663260980_20261209145513765795.jpg",
+                          "imageType": "10",
+                          "isVrExposed": false
+                        }
+                      ]
+                    },
+                    "articleMedia": {
+                      "imageUrl": "https://landthumb-phinf.pstatic.net/20261209_2/1796795716406gbGfI_JPEG/2663260980_20261209145513765793.jpg",
+                      "imageType": "10",
+                      "imageCount": 8,
+                      "isVrExposed": false,
+                      "photos": [
+                        {
+                          "imageId": "2663260980@20261209145513765778",
+                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_199/1796795716404HjCfq_JPEG/2663260980_20261209145513765778.jpg",
+                          "imageType": "10",
+                          "isVrExposed": false
+                        },
+                        {
+                          "imageId": "2663260980@20261209145513765779",
+                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_291/1796795716404LzpAT_JPEG/2663260980_20261209145513765779.jpg",
+                          "imageType": "10",
+                          "isVrExposed": false
+                        },
+                        {
+                          "imageId": "2663260980@20261209145513765787",
+                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_153/1796795716404N5SlK_JPEG/2663260980_20261209145513765787.jpg",
+                          "imageType": "10",
+                          "isVrExposed": false
+                        },
+                        {
+                          "imageId": "2663260980@20261209145513765789",
+                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_107/17967957164075I1m9_JPEG/2663260980_20261209145513765789.jpg",
+                          "imageType": "10",
+                          "isVrExposed": false
+                        },
+                        {
+                          "imageId": "2663260980@20261209145513765791",
+                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_145/1796795716409bds5W_JPEG/2663260980_20261209145513765791.jpg",
+                          "imageType": "10",
+                          "isVrExposed": false
+                        },
+                        {
+                          "imageId": "2663260980@20261209145513765793",
+                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_2/1796795716406gbGfI_JPEG/2663260980_20261209145513765793.jpg",
+                          "imageType": "10",
+                          "isVrExposed": false
+                        },
+                        {
+                          "imageId": "2663260980@20261209145513765794",
+                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_127/1796795716736Cwkq2_JPEG/2663260980_20261209145513765794.jpg",
+                          "imageType": "10",
+                          "isVrExposed": false
+                        },
+                        {
+                          "imageId": "2663260980@20261209145513765795",
+                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_228/1796795716744DkOYB_JPEG/2663260980_20261209145513765795.jpg",
+                          "imageType": "10",
+                          "isVrExposed": false
+                        }
+                      ]
+                    },
+                    "address": {
+                      "city": "경기도",
+                      "division": "과천시",
+                      "sector": "갈현동",
+                      "legalDivisionNumber": "4129010300",
+                      "coordinates": {
+                        "xCoordinate": 126.981204,
+                        "yCoordinate": 37.40659
+                      }
+                    },
+                    "priceInfo": {
+                      "dealPrice": 1800000000,
+                      "warrantyPrice": 0,
+                      "rentPrice": 0,
+                      "managementFeeAmount": 300000,
+                      "priceChangeStatus": -1,
+                      "priceChangeHistories": [
+                        {
+                          "modifiedDate": "2026-11-21T10:48:02",
+                          "dealPrice": 1890000000
+                        },
+                        {
+                          "modifiedDate": "2026-12-09T14:55:17",
+                          "dealPrice": 1800000000
+                        }
+                      ]
+                    },
+                    "haveFavorite": false
+                  }
+                ]
+              }
+            },
+            {
+              "representativeArticleInfo": {
+                "complexName": "과천제이드자이",
+                "complexNumber": 129776,
                 "articleNumber": "2666907599",
                 "articleName": "과천제이드자이",
                 "dongName": "902",
@@ -4729,477 +5123,6 @@
                       "rentPrice": 0,
                       "managementFeeAmount": 250000,
                       "priceChangeStatus": 0
-                    },
-                    "haveFavorite": false
-                  }
-                ]
-              }
-            },
-            {
-              "representativeArticleInfo": {
-                "complexName": "과천제이드자이",
-                "complexNumber": 129776,
-                "articleNumber": "2667011907",
-                "articleName": "과천제이드자이",
-                "dongName": "902",
-                "tradeType": "A1",
-                "realEstateType": "A01",
-                "spaceInfo": {
-                  "supplySpace": 82.71,
-                  "contractSpace": 122.77,
-                  "exclusiveSpace": 59.99,
-                  "landSpace": 27500,
-                  "floorSpace": 0,
-                  "supplySpaceName": "82A",
-                  "exclusiveSpaceName": "59.99A",
-                  "nameType": "A"
-                },
-                "landInfo": {},
-                "buildingInfo": {
-                  "buildingConjunctionDateType": "CDY01",
-                  "buildingConjunctionDate": "20211224",
-                  "approvalElapsedYear": 5
-                },
-                "verificationInfo": {
-                  "verificationType": "OWNER",
-                  "isAssociationArticle": false,
-                  "exposureStartDate": "2026-12-09",
-                  "articleConfirmDate": "2026-12-09"
-                },
-                "brokerInfo": {
-                  "cpId": "ten",
-                  "brokerageName": "공작LG공인중개사사무소",
-                  "brokerName": "텐컴즈",
-                  "cpOutLinkType": "CP_NAME"
-                },
-                "articleDetail": {
-                  "direction": "WS",
-                  "directionStandard": "거실 기준",
-                  "articleFeatureDescription": "추천.옵션좋음.이쁜집.입주협의",
-                  "directTrade": false,
-                  "floorInfo": "저/25",
-                  "floorDetailInfo": {
-                    "targetFloor": "저",
-                    "totalFloor": "25",
-                    "groundTotalFloor": "-",
-                    "undergroundTotalFloor": "-",
-                    "floorType": "20",
-                    "residenceType": "1"
-                  },
-                  "isSafeLessorOfHug": false
-                },
-                "articleMediaDto": {
-                  "imageCount": 0,
-                  "isVrExposed": false,
-                  "photos": []
-                },
-                "articleMedia": {
-                  "imageCount": 0,
-                  "isVrExposed": false,
-                  "photos": []
-                },
-                "address": {
-                  "city": "경기도",
-                  "division": "과천시",
-                  "sector": "갈현동",
-                  "legalDivisionNumber": "4129010300",
-                  "coordinates": {
-                    "xCoordinate": 126.981204,
-                    "yCoordinate": 37.40659
-                  }
-                },
-                "priceInfo": {
-                  "dealPrice": 1830000000,
-                  "warrantyPrice": 0,
-                  "rentPrice": 0,
-                  "managementFeeAmount": 230000,
-                  "priceChangeStatus": 0
-                }
-              },
-              "duplicatedArticleInfo": {
-                "representativePriceInfo": {
-                  "dealPrice": {
-                    "minPrice": 1800000000,
-                    "maxPrice": 1830000000
-                  },
-                  "warrantyPrice": {
-                    "minPrice": 0,
-                    "maxPrice": 0
-                  },
-                  "rentPrice": {
-                    "minPrice": 0,
-                    "maxPrice": 0
-                  },
-                  "premiumPrice": {
-                    "minPrice": 0,
-                    "maxPrice": 0
-                  }
-                },
-                "realtorCount": 3,
-                "directTradeCount": 0,
-                "articleInfoList": [
-                  {
-                    "complexName": "과천제이드자이",
-                    "complexNumber": 129776,
-                    "articleNumber": "2667004648",
-                    "articleName": "과천제이드자이",
-                    "dongName": "902",
-                    "tradeType": "A1",
-                    "realEstateType": "A01",
-                    "spaceInfo": {
-                      "supplySpace": 82.71,
-                      "contractSpace": 122.77,
-                      "exclusiveSpace": 59.99,
-                      "landSpace": 27500,
-                      "floorSpace": 0,
-                      "supplySpaceName": "82A",
-                      "exclusiveSpaceName": "59.99A",
-                      "nameType": "A"
-                    },
-                    "landInfo": {},
-                    "buildingInfo": {
-                      "buildingConjunctionDateType": "CDY01",
-                      "buildingConjunctionDate": "20211224",
-                      "approvalElapsedYear": 5
-                    },
-                    "verificationInfo": {
-                      "verificationType": "OWNER",
-                      "isAssociationArticle": false,
-                      "exposureStartDate": "2026-12-09",
-                      "articleConfirmDate": "2026-12-09"
-                    },
-                    "brokerInfo": {
-                      "cpId": "ten",
-                      "brokerageName": "공작럭키공인중개사사무소",
-                      "brokerName": "텐컴즈",
-                      "cpOutLinkType": "CP_NAME"
-                    },
-                    "articleDetail": {
-                      "direction": "WS",
-                      "directionStandard": "거실 기준",
-                      "articleFeatureDescription": "옵션좋은집 과천율목초중인접 입주협의",
-                      "directTrade": false,
-                      "floorInfo": "저/25",
-                      "floorDetailInfo": {
-                        "targetFloor": "저",
-                        "totalFloor": "25",
-                        "groundTotalFloor": "-",
-                        "undergroundTotalFloor": "-",
-                        "floorType": "20",
-                        "residenceType": "1"
-                      },
-                      "isSafeLessorOfHug": false
-                    },
-                    "articleMediaDto": {
-                      "imageCount": 0,
-                      "isVrExposed": false,
-                      "photos": []
-                    },
-                    "articleMedia": {
-                      "imageCount": 0,
-                      "isVrExposed": false,
-                      "photos": []
-                    },
-                    "address": {
-                      "city": "경기도",
-                      "division": "과천시",
-                      "sector": "갈현동",
-                      "legalDivisionNumber": "4129010300",
-                      "coordinates": {
-                        "xCoordinate": 126.981204,
-                        "yCoordinate": 37.40659
-                      }
-                    },
-                    "priceInfo": {
-                      "dealPrice": 1830000000,
-                      "warrantyPrice": 0,
-                      "rentPrice": 0,
-                      "managementFeeAmount": 300000,
-                      "priceChangeStatus": -1,
-                      "priceChangeHistories": [
-                        {
-                          "modifiedDate": "2026-12-09T15:50:19",
-                          "dealPrice": 1890000000
-                        },
-                        {
-                          "modifiedDate": "2026-12-09T16:02:33",
-                          "dealPrice": 1830000000
-                        }
-                      ]
-                    },
-                    "haveFavorite": false
-                  },
-                  {
-                    "complexName": "과천제이드자이",
-                    "complexNumber": 129776,
-                    "articleNumber": "2667011907",
-                    "articleName": "과천제이드자이",
-                    "dongName": "902",
-                    "tradeType": "A1",
-                    "realEstateType": "A01",
-                    "spaceInfo": {
-                      "supplySpace": 82.71,
-                      "contractSpace": 122.77,
-                      "exclusiveSpace": 59.99,
-                      "landSpace": 27500,
-                      "floorSpace": 0,
-                      "supplySpaceName": "82A",
-                      "exclusiveSpaceName": "59.99A",
-                      "nameType": "A"
-                    },
-                    "landInfo": {},
-                    "buildingInfo": {
-                      "buildingConjunctionDateType": "CDY01",
-                      "buildingConjunctionDate": "20211224",
-                      "approvalElapsedYear": 5
-                    },
-                    "verificationInfo": {
-                      "verificationType": "OWNER",
-                      "isAssociationArticle": false,
-                      "exposureStartDate": "2026-12-09",
-                      "articleConfirmDate": "2026-12-09"
-                    },
-                    "brokerInfo": {
-                      "cpId": "ten",
-                      "brokerageName": "공작LG공인중개사사무소",
-                      "brokerName": "텐컴즈",
-                      "cpOutLinkType": "CP_NAME"
-                    },
-                    "articleDetail": {
-                      "direction": "WS",
-                      "directionStandard": "거실 기준",
-                      "articleFeatureDescription": "추천.옵션좋음.이쁜집.입주협의",
-                      "directTrade": false,
-                      "floorInfo": "저/25",
-                      "floorDetailInfo": {
-                        "targetFloor": "저",
-                        "totalFloor": "25",
-                        "groundTotalFloor": "-",
-                        "undergroundTotalFloor": "-",
-                        "floorType": "20",
-                        "residenceType": "1"
-                      },
-                      "isSafeLessorOfHug": false
-                    },
-                    "articleMediaDto": {
-                      "imageCount": 0,
-                      "isVrExposed": false,
-                      "photos": []
-                    },
-                    "articleMedia": {
-                      "imageCount": 0,
-                      "isVrExposed": false,
-                      "photos": []
-                    },
-                    "address": {
-                      "city": "경기도",
-                      "division": "과천시",
-                      "sector": "갈현동",
-                      "legalDivisionNumber": "4129010300",
-                      "coordinates": {
-                        "xCoordinate": 126.981204,
-                        "yCoordinate": 37.40659
-                      }
-                    },
-                    "priceInfo": {
-                      "dealPrice": 1830000000,
-                      "warrantyPrice": 0,
-                      "rentPrice": 0,
-                      "managementFeeAmount": 230000,
-                      "priceChangeStatus": 0
-                    },
-                    "haveFavorite": false
-                  },
-                  {
-                    "complexName": "과천제이드자이",
-                    "complexNumber": 129776,
-                    "articleNumber": "2663260980",
-                    "articleName": "과천제이드자이",
-                    "dongName": "902",
-                    "tradeType": "A1",
-                    "realEstateType": "A01",
-                    "spaceInfo": {
-                      "supplySpace": 82.71,
-                      "contractSpace": 122.77,
-                      "exclusiveSpace": 59.99,
-                      "landSpace": 27500,
-                      "floorSpace": 0,
-                      "supplySpaceName": "82A",
-                      "exclusiveSpaceName": "59.99A",
-                      "nameType": "A"
-                    },
-                    "landInfo": {},
-                    "buildingInfo": {
-                      "buildingConjunctionDateType": "CDY01",
-                      "buildingConjunctionDate": "20211224",
-                      "approvalElapsedYear": 5
-                    },
-                    "verificationInfo": {
-                      "verificationType": "OWNER",
-                      "isAssociationArticle": false,
-                      "exposureStartDate": "2026-11-21",
-                      "articleConfirmDate": "2026-11-21"
-                    },
-                    "brokerInfo": {
-                      "cpId": "bizmk",
-                      "brokerageName": "과천제이드자이공인중개사사무소",
-                      "brokerName": "매경부동산",
-                      "cpOutLinkType": "CP_NAME"
-                    },
-                    "articleDetail": {
-                      "direction": "WS",
-                      "directionStandard": "거실 기준",
-                      "articleFeatureDescription": "임장가능 ,옵션좋은 예쁜집,",
-                      "directTrade": false,
-                      "floorInfo": "저/25",
-                      "floorDetailInfo": {
-                        "targetFloor": "저",
-                        "totalFloor": "25",
-                        "groundTotalFloor": "-",
-                        "undergroundTotalFloor": "-",
-                        "floorType": "20",
-                        "residenceType": "1"
-                      },
-                      "isSafeLessorOfHug": false
-                    },
-                    "articleMediaDto": {
-                      "imageUrl": "https://landthumb-phinf.pstatic.net/20261209_2/1796795716406gbGfI_JPEG/2663260980_20261209145513765793.jpg",
-                      "imageType": "10",
-                      "imageCount": 8,
-                      "isVrExposed": false,
-                      "photos": [
-                        {
-                          "imageId": "2663260980@20261209145513765778",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_199/1796795716404HjCfq_JPEG/2663260980_20261209145513765778.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2663260980@20261209145513765779",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_291/1796795716404LzpAT_JPEG/2663260980_20261209145513765779.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2663260980@20261209145513765787",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_153/1796795716404N5SlK_JPEG/2663260980_20261209145513765787.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2663260980@20261209145513765789",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_107/17967957164075I1m9_JPEG/2663260980_20261209145513765789.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2663260980@20261209145513765791",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_145/1796795716409bds5W_JPEG/2663260980_20261209145513765791.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2663260980@20261209145513765793",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_2/1796795716406gbGfI_JPEG/2663260980_20261209145513765793.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2663260980@20261209145513765794",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_127/1796795716736Cwkq2_JPEG/2663260980_20261209145513765794.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2663260980@20261209145513765795",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_228/1796795716744DkOYB_JPEG/2663260980_20261209145513765795.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        }
-                      ]
-                    },
-                    "articleMedia": {
-                      "imageUrl": "https://landthumb-phinf.pstatic.net/20261209_2/1796795716406gbGfI_JPEG/2663260980_20261209145513765793.jpg",
-                      "imageType": "10",
-                      "imageCount": 8,
-                      "isVrExposed": false,
-                      "photos": [
-                        {
-                          "imageId": "2663260980@20261209145513765778",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_199/1796795716404HjCfq_JPEG/2663260980_20261209145513765778.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2663260980@20261209145513765779",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_291/1796795716404LzpAT_JPEG/2663260980_20261209145513765779.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2663260980@20261209145513765787",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_153/1796795716404N5SlK_JPEG/2663260980_20261209145513765787.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2663260980@20261209145513765789",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_107/17967957164075I1m9_JPEG/2663260980_20261209145513765789.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2663260980@20261209145513765791",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_145/1796795716409bds5W_JPEG/2663260980_20261209145513765791.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2663260980@20261209145513765793",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_2/1796795716406gbGfI_JPEG/2663260980_20261209145513765793.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2663260980@20261209145513765794",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_127/1796795716736Cwkq2_JPEG/2663260980_20261209145513765794.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2663260980@20261209145513765795",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261209_228/1796795716744DkOYB_JPEG/2663260980_20261209145513765795.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        }
-                      ]
-                    },
-                    "address": {
-                      "city": "경기도",
-                      "division": "과천시",
-                      "sector": "갈현동",
-                      "legalDivisionNumber": "4129010300",
-                      "coordinates": {
-                        "xCoordinate": 126.981204,
-                        "yCoordinate": 37.40659
-                      }
-                    },
-                    "priceInfo": {
-                      "dealPrice": 1800000000,
-                      "warrantyPrice": 0,
-                      "rentPrice": 0,
-                      "managementFeeAmount": 300000,
-                      "priceChangeStatus": -1,
-                      "priceChangeHistories": [
-                        {
-                          "modifiedDate": "2026-11-21T10:48:02",
-                          "dealPrice": 1890000000
-                        },
-                        {
-                          "modifiedDate": "2026-12-09T14:55:17",
-                          "dealPrice": 1800000000
-                        }
-                      ]
                     },
                     "haveFavorite": false
                   }
@@ -6629,88 +6552,6 @@
               "representativeArticleInfo": {
                 "complexName": "과천제이드자이",
                 "complexNumber": 129776,
-                "articleNumber": "2667017095",
-                "articleName": "과천제이드자이",
-                "dongName": "907",
-                "tradeType": "A1",
-                "realEstateType": "A01",
-                "spaceInfo": {
-                  "supplySpace": 82.71,
-                  "contractSpace": 122.77,
-                  "exclusiveSpace": 59.99,
-                  "landSpace": 27500,
-                  "floorSpace": 0,
-                  "supplySpaceName": "82A",
-                  "exclusiveSpaceName": "59.99A",
-                  "nameType": "A"
-                },
-                "landInfo": {},
-                "buildingInfo": {
-                  "buildingConjunctionDateType": "CDY01",
-                  "buildingConjunctionDate": "20211224",
-                  "approvalElapsedYear": 5
-                },
-                "verificationInfo": {
-                  "verificationType": "NONE",
-                  "isAssociationArticle": true,
-                  "exposureStartDate": "2026-12-09",
-                  "articleConfirmDate": "2026-12-09"
-                },
-                "brokerInfo": {
-                  "cpId": "KAR",
-                  "brokerageName": "과천그랑레브데시앙공인중개사사무소",
-                  "brokerName": "한국공인중개사협회",
-                  "cpOutLinkType": "NONE"
-                },
-                "articleDetail": {
-                  "direction": "WS",
-                  "directionStandard": "거실 기준",
-                  "articleFeatureDescription": "59A 발코니 확장으로 더 넓어진 4베이 o 믿고 선택하는 자이",
-                  "directTrade": false,
-                  "floorInfo": "중/20",
-                  "floorDetailInfo": {
-                    "targetFloor": "중",
-                    "totalFloor": "20",
-                    "groundTotalFloor": "-",
-                    "undergroundTotalFloor": "-",
-                    "floorType": "20",
-                    "residenceType": "1"
-                  },
-                  "isSafeLessorOfHug": false
-                },
-                "articleMediaDto": {
-                  "imageCount": 0,
-                  "isVrExposed": false,
-                  "photos": []
-                },
-                "articleMedia": {
-                  "imageCount": 0,
-                  "isVrExposed": false,
-                  "photos": []
-                },
-                "address": {
-                  "city": "경기도",
-                  "division": "과천시",
-                  "sector": "갈현동",
-                  "legalDivisionNumber": "4129010300",
-                  "coordinates": {
-                    "xCoordinate": 126.982534,
-                    "yCoordinate": 37.406611
-                  }
-                },
-                "priceInfo": {
-                  "dealPrice": 1850000000,
-                  "warrantyPrice": 0,
-                  "rentPrice": 0,
-                  "managementFeeAmount": 290000,
-                  "priceChangeStatus": 0
-                }
-              }
-            },
-            {
-              "representativeArticleInfo": {
-                "complexName": "과천제이드자이",
-                "complexNumber": 129776,
                 "articleNumber": "2667017200",
                 "articleName": "과천제이드자이",
                 "dongName": "901",
@@ -6788,6 +6629,88 @@
                   "priceChangeStatus": 0
                 }
               }
+            },
+            {
+              "representativeArticleInfo": {
+                "complexName": "과천제이드자이",
+                "complexNumber": 129776,
+                "articleNumber": "2667017095",
+                "articleName": "과천제이드자이",
+                "dongName": "907",
+                "tradeType": "A1",
+                "realEstateType": "A01",
+                "spaceInfo": {
+                  "supplySpace": 82.71,
+                  "contractSpace": 122.77,
+                  "exclusiveSpace": 59.99,
+                  "landSpace": 27500,
+                  "floorSpace": 0,
+                  "supplySpaceName": "82A",
+                  "exclusiveSpaceName": "59.99A",
+                  "nameType": "A"
+                },
+                "landInfo": {},
+                "buildingInfo": {
+                  "buildingConjunctionDateType": "CDY01",
+                  "buildingConjunctionDate": "20211224",
+                  "approvalElapsedYear": 5
+                },
+                "verificationInfo": {
+                  "verificationType": "NONE",
+                  "isAssociationArticle": true,
+                  "exposureStartDate": "2026-12-09",
+                  "articleConfirmDate": "2026-12-09"
+                },
+                "brokerInfo": {
+                  "cpId": "KAR",
+                  "brokerageName": "과천그랑레브데시앙공인중개사사무소",
+                  "brokerName": "한국공인중개사협회",
+                  "cpOutLinkType": "NONE"
+                },
+                "articleDetail": {
+                  "direction": "WS",
+                  "directionStandard": "거실 기준",
+                  "articleFeatureDescription": "59A 발코니 확장으로 더 넓어진 4베이 o 믿고 선택하는 자이",
+                  "directTrade": false,
+                  "floorInfo": "중/20",
+                  "floorDetailInfo": {
+                    "targetFloor": "중",
+                    "totalFloor": "20",
+                    "groundTotalFloor": "-",
+                    "undergroundTotalFloor": "-",
+                    "floorType": "20",
+                    "residenceType": "1"
+                  },
+                  "isSafeLessorOfHug": false
+                },
+                "articleMediaDto": {
+                  "imageCount": 0,
+                  "isVrExposed": false,
+                  "photos": []
+                },
+                "articleMedia": {
+                  "imageCount": 0,
+                  "isVrExposed": false,
+                  "photos": []
+                },
+                "address": {
+                  "city": "경기도",
+                  "division": "과천시",
+                  "sector": "갈현동",
+                  "legalDivisionNumber": "4129010300",
+                  "coordinates": {
+                    "xCoordinate": 126.982534,
+                    "yCoordinate": 37.406611
+                  }
+                },
+                "priceInfo": {
+                  "dealPrice": 1850000000,
+                  "warrantyPrice": 0,
+                  "rentPrice": 0,
+                  "managementFeeAmount": 290000,
+                  "priceChangeStatus": 0
+                }
+              }
             }
           ]
         }
@@ -6817,13 +6740,13 @@
         "detailCode": "success",
         "message": "",
         "result": {
-          "seed": "1f4ac594-bdac-413e-8e95-c50ed6a84744",
+          "seed": "c453c361-415a-4157-8eb6-59eb542bc676",
           "lastInfo": [
             0,
-            -119.05248437944476,
+            -139.38086472074968,
             "2665790548"
           ],
-          "nextPageToken": "WzAuMCwtMTE5LjA1MjQ4NDM3OTQ0NDc2LCIyNjY1NzkwNTQ4Il0",
+          "nextPageToken": "WzAuMCwtMTM5LjM4MDg2NDcyMDc0OTY4LCIyNjY1NzkwNTQ4Il0",
           "hasNextPage": false,
           "totalCount": 9,
           "list": [
@@ -6981,7 +6904,7 @@
                     "maxPrice": 0
                   }
                 },
-                "realtorCount": 3,
+                "realtorCount": 2,
                 "directTradeCount": 0,
                 "articleInfoList": [
                   {
@@ -7301,87 +7224,6 @@
                       "priceChangeStatus": 0
                     },
                     "haveFavorite": false
-                  },
-                  {
-                    "complexName": "과천제이드자이",
-                    "complexNumber": 129776,
-                    "articleNumber": "2660890673",
-                    "articleName": "과천제이드자이",
-                    "dongName": "901",
-                    "tradeType": "A1",
-                    "realEstateType": "A01",
-                    "spaceInfo": {
-                      "supplySpace": 82.71,
-                      "contractSpace": 122.77,
-                      "exclusiveSpace": 59.99,
-                      "landSpace": 27500,
-                      "floorSpace": 0,
-                      "supplySpaceName": "82C",
-                      "exclusiveSpaceName": "59.99C",
-                      "nameType": "C"
-                    },
-                    "landInfo": {},
-                    "buildingInfo": {
-                      "buildingConjunctionDateType": "CDY01",
-                      "buildingConjunctionDate": "20211224",
-                      "approvalElapsedYear": 5
-                    },
-                    "verificationInfo": {
-                      "verificationType": "NDOC1",
-                      "isAssociationArticle": false,
-                      "exposureStartDate": "2026-11-10",
-                      "articleConfirmDate": "2026-11-10"
-                    },
-                    "brokerInfo": {
-                      "cpId": "thebiz",
-                      "brokerageName": "대광공인중개사무소",
-                      "brokerName": "이실장플러스",
-                      "cpOutLinkType": "NONE"
-                    },
-                    "articleDetail": {
-                      "direction": "WS",
-                      "directionStandard": "거실 기준",
-                      "articleFeatureDescription": "남서향, 풀옵션, 에어컨4, 김치냉장고빌트인",
-                      "directTrade": false,
-                      "floorInfo": "중/25",
-                      "floorDetailInfo": {
-                        "targetFloor": "중",
-                        "totalFloor": "25",
-                        "groundTotalFloor": "-",
-                        "undergroundTotalFloor": "-",
-                        "floorType": "20",
-                        "residenceType": "1"
-                      },
-                      "isSafeLessorOfHug": false
-                    },
-                    "articleMediaDto": {
-                      "imageCount": 0,
-                      "isVrExposed": false,
-                      "photos": []
-                    },
-                    "articleMedia": {
-                      "imageCount": 0,
-                      "isVrExposed": false,
-                      "photos": []
-                    },
-                    "address": {
-                      "city": "경기도",
-                      "division": "과천시",
-                      "sector": "갈현동",
-                      "legalDivisionNumber": "4129010300",
-                      "coordinates": {
-                        "xCoordinate": 126.981745,
-                        "yCoordinate": 37.406675
-                      }
-                    },
-                    "priceInfo": {
-                      "dealPrice": 1900000000,
-                      "warrantyPrice": 0,
-                      "rentPrice": 0,
-                      "managementFeeAmount": 250000,
-                      "priceChangeStatus": 0
-                    },
-                    "haveFavorite": false
                   }
                 ]
               }
@@ -7594,7 +7436,7 @@
                     "maxPrice": 0
                   }
                 },
-                "realtorCount": 3,
+                "realtorCount": 2,
                 "directTradeCount": 0,
                 "articleInfoList": [
                   {
@@ -7907,221 +7749,6 @@
                       "warrantyPrice": 0,
                       "rentPrice": 0,
                       "managementFeeAmount": 280000,
-                      "priceChangeStatus": 0
-                    },
-                    "haveFavorite": false
-                  },
-                  {
-                    "complexName": "과천제이드자이",
-                    "complexNumber": 129776,
-                    "articleNumber": "2660919780",
-                    "articleName": "과천제이드자이",
-                    "dongName": "903",
-                    "tradeType": "A1",
-                    "realEstateType": "A01",
-                    "spaceInfo": {
-                      "supplySpace": 82.71,
-                      "contractSpace": 122.77,
-                      "exclusiveSpace": 59.99,
-                      "landSpace": 27500,
-                      "floorSpace": 0,
-                      "supplySpaceName": "82C",
-                      "exclusiveSpaceName": "59.99C",
-                      "nameType": "C"
-                    },
-                    "landInfo": {},
-                    "buildingInfo": {
-                      "buildingConjunctionDateType": "CDY01",
-                      "buildingConjunctionDate": "20211224",
-                      "approvalElapsedYear": 5
-                    },
-                    "verificationInfo": {
-                      "verificationType": "NDOC1",
-                      "isAssociationArticle": false,
-                      "exposureStartDate": "2026-11-10",
-                      "articleConfirmDate": "2026-11-10"
-                    },
-                    "brokerInfo": {
-                      "cpId": "bizmk",
-                      "brokerageName": "과천파트너공인중개사사무소",
-                      "brokerName": "매경부동산",
-                      "cpOutLinkType": "CP_NAME"
-                    },
-                    "articleDetail": {
-                      "direction": "ES",
-                      "directionStandard": "거실 기준",
-                      "articleFeatureDescription": "쿼드러플역세권의 가치.선호도높은59C타입.생활동선 편하고 공원인접",
-                      "directTrade": false,
-                      "floorInfo": "저/15",
-                      "floorDetailInfo": {
-                        "targetFloor": "저",
-                        "totalFloor": "15",
-                        "groundTotalFloor": "-",
-                        "undergroundTotalFloor": "-",
-                        "floorType": "20",
-                        "residenceType": "1"
-                      },
-                      "isSafeLessorOfHug": false
-                    },
-                    "articleMediaDto": {
-                      "imageCount": 11,
-                      "isVrExposed": false,
-                      "photos": [
-                        {
-                          "imageId": "2660919780@20261110140629524907",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_282/17942871918558LevS_JPEG/2660919780_20261110140629524907.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2660919780@20261110140629524916",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_53/1794287191857B39Lq_JPEG/2660919780_20261110140629524916.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2660919780@20261110140629524917",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_298/1794287191859pY4Rn_JPEG/2660919780_20261110140629524917.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2660919780@20261110140629524918",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_112/1794287191860eH7I3_JPEG/2660919780_20261110140629524918.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2660919780@20261110140629524920",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_221/1794287191862Nxc4o_JPEG/2660919780_20261110140629524920.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2660919780@20261110140629524921",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_177/1794287191859sWv5r_JPEG/2660919780_20261110140629524921.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2660919780@20261110140629524922",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_20/1794287191861wwPVh_JPEG/2660919780_20261110140629524922.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2660919780@20261110140629524923",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_166/1794287191862PshGv_JPEG/2660919780_20261110140629524923.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2660919780@20261110140629524924",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_29/1794287191860qpgic_JPEG/2660919780_20261110140629524924.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2660919780@20261110140629524927",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_250/1794287192229twqEH_JPEG/2660919780_20261110140629524927.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2660919780@20261110140629524929",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_94/1794287192259jp4ND_JPEG/2660919780_20261110140629524929.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        }
-                      ]
-                    },
-                    "articleMedia": {
-                      "imageCount": 11,
-                      "isVrExposed": false,
-                      "photos": [
-                        {
-                          "imageId": "2660919780@20261110140629524907",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_282/17942871918558LevS_JPEG/2660919780_20261110140629524907.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2660919780@20261110140629524916",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_53/1794287191857B39Lq_JPEG/2660919780_20261110140629524916.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2660919780@20261110140629524917",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_298/1794287191859pY4Rn_JPEG/2660919780_20261110140629524917.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2660919780@20261110140629524918",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_112/1794287191860eH7I3_JPEG/2660919780_20261110140629524918.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2660919780@20261110140629524920",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_221/1794287191862Nxc4o_JPEG/2660919780_20261110140629524920.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2660919780@20261110140629524921",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_177/1794287191859sWv5r_JPEG/2660919780_20261110140629524921.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2660919780@20261110140629524922",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_20/1794287191861wwPVh_JPEG/2660919780_20261110140629524922.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2660919780@20261110140629524923",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_166/1794287191862PshGv_JPEG/2660919780_20261110140629524923.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2660919780@20261110140629524924",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_29/1794287191860qpgic_JPEG/2660919780_20261110140629524924.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2660919780@20261110140629524927",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_250/1794287192229twqEH_JPEG/2660919780_20261110140629524927.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        },
-                        {
-                          "imageId": "2660919780@20261110140629524929",
-                          "imagePath": "https://landthumb-phinf.pstatic.net/20261110_94/1794287192259jp4ND_JPEG/2660919780_20261110140629524929.jpg",
-                          "imageType": "10",
-                          "isVrExposed": false
-                        }
-                      ]
-                    },
-                    "address": {
-                      "city": "경기도",
-                      "division": "과천시",
-                      "sector": "갈현동",
-                      "legalDivisionNumber": "4129010300",
-                      "coordinates": {
-                        "xCoordinate": 126.980935,
-                        "yCoordinate": 37.406116
-                      }
-                    },
-                    "priceInfo": {
-                      "dealPrice": 1850000000,
-                      "warrantyPrice": 0,
-                      "rentPrice": 0,
-                      "managementFeeAmount": 250000,
                       "priceChangeStatus": 0
                     },
                     "haveFavorite": false
