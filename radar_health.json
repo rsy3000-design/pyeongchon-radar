@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "type": "pyeongchon_radar_health",
-  "collectedAtKST": "2026-12-11T07:00:44+09:00",
-  "runId": "MIcpmK8KHc2xxRdKK",
+  "collectedAtKST": "2026-12-12T07:09:22+09:00",
+  "runId": "oqObCp95ToAvn52Ne",
   "status": "DEGRADED",
   "flags": [
     "DATA_QUALITY_WARNING"
@@ -15,7 +15,7 @@
       "typeLabel": "59A",
       "pyeongTypeNumber": 5,
       "complete": true,
-      "advertisementCount": 27,
+      "advertisementCount": 31,
       "expectedGroupCount": 14,
       "collectedGroupCount": 14,
       "pagesRead": 1,
@@ -26,9 +26,9 @@
       "typeLabel": "59C",
       "pyeongTypeNumber": 4,
       "complete": true,
-      "advertisementCount": 15,
-      "expectedGroupCount": 9,
-      "collectedGroupCount": 9,
+      "advertisementCount": 17,
+      "expectedGroupCount": 10,
+      "collectedGroupCount": 10,
       "pagesRead": 1,
       "errors": [],
       "status": "OK"
